@@ -66,4 +66,4 @@ On Linux, when the engine comes from GitHub (not `../engine`), SwiftPM drops the
 
 See [LICENSE](LICENSE). The Demo's models have their own licenses: [Sources/Demo/Models/LICENSE.md](Sources/Demo/Models/LICENSE.md).
 
-The Acro name, logo and app icon are trademarks of The Acro Authors and are not covered by the MPL. Using them to refer to Acro, including "Made with Acro" credits, is welcome; see the [trademark policy](https://github.com/acro-game-engine/branding/blob/main/TRADEMARKS.md). The official logo files are in [acro-game-engine/branding](https://github.com/acro-game-engine/branding).
+The Acro name, logo and app icon are trademarks of the Acro Team and are not covered by the MPL. Using them to refer to Acro, including "Made with Acro" credits, is welcome; see the [trademark policy](https://github.com/acro-game-engine/branding/blob/main/TRADEMARKS.md). The official logo files are in [acro-game-engine/branding](https://github.com/acro-game-engine/branding).
