@@ -1,0 +1,10 @@
+.build/
+.build-wasm/
+.swiftpm/
+*.xcodeproj
+DerivedData/
+.DS_Store
+# Package.resolved pins the engine's revision: the samples follow the engine's main branch.
+Package.resolved
+# Build output (exports, release folders)
+/Build/
