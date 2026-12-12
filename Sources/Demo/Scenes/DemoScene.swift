@@ -137,4 +137,5 @@ extension DemoScene {
     WorldScene.self,
     TownScene.self,
     Menus5CScene.self,
+    Steam7CScene.self,
 ]
