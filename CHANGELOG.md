@@ -4,5 +4,8 @@ Notable changes to the Acro samples are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+### Added
+- Demo scene `items5b` (engine Roadmap 5B): the MMO HUD kit's crafting window at a forge and an anvil with swords being smithed, bags with the weight carried and currencies, a chest and a pickup that grant real items; `ITEMS5B_WINDOW=vendor` shows the vendor window (an offer costing a currency, buyback), `=loot` the loot window with need / greed rolls.
+
 ### Changed
 - The samples moved out of the Acro monorepo ([thenatespack/Acro](https://github.com/thenatespack/Acro), which has their earlier history) into this repository: Demo, SampleGame and its project (`Projects/SampleGame`), Orbfall, the WasmPlayer spike, and the scripts that use them (`render-scenes.sh`, `check-quicksave.sh`, `web-player.sh`, `wasm-size.sh`). The package depends on the [engine](https://github.com/acro-game-engine/engine) by path (`../engine`, or `ACRO_ENGINE`) when a checkout is there, else on its `main` branch on GitHub.
