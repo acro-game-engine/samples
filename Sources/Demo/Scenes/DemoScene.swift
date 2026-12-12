@@ -133,6 +133,7 @@ extension DemoScene {
     ShadowFaceScene.self,
     MMOHUDScene.self,
     ItemsScene.self,
+    FiringRangeScene.self,
     WorldMapScene.self,
     CharactersScene.self,
     WorldScene.self,
