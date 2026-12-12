@@ -140,4 +140,5 @@ extension DemoScene {
     WorldScene.self,
     TownScene.self,
     Menus5CScene.self,
+    Brain7BScene.self,
 ]
