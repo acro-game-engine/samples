@@ -146,4 +146,5 @@ extension DemoScene {
     Lobby8BScene.self,
     Face8CScene.self,
     Weather9AScene.self,
+    Rollback10CScene.self,
 ]
