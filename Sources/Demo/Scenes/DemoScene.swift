@@ -142,4 +142,5 @@ extension DemoScene {
     Menus5CScene.self,
     Brain7BScene.self,
     Steam7CScene.self,
+    ScreenSpace8AScene.self,
 ]
