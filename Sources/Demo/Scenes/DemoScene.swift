@@ -141,4 +141,5 @@ extension DemoScene {
     TownScene.self,
     Menus5CScene.self,
     Brain7BScene.self,
+    Steam7CScene.self,
 ]
