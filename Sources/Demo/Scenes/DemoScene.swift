@@ -101,6 +101,7 @@ extension DemoScene {
     SkyScene.self,
     AtmosphereScene.self,
     WeatherScene.self,
+    WaterScene.self,
     PhysicsScene.self,
     Audio3DScene.self,
     CharacterScene.self,
