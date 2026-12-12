@@ -145,4 +145,5 @@ extension DemoScene {
     ScreenSpace8AScene.self,
     Lobby8BScene.self,
     Face8CScene.self,
+    Weather9AScene.self,
 ]
