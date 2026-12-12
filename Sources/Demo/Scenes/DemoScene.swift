@@ -144,4 +144,5 @@ extension DemoScene {
     Steam7CScene.self,
     ScreenSpace8AScene.self,
     Lobby8BScene.self,
+    Weather9AScene.self,
 ]
