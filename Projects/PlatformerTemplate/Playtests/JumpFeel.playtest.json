@@ -1,0 +1,200 @@
+{
+  "format": "Acro.Playtest",
+  "version": 1,
+  "name": "Jump feel: a held jump reaches the full height, a tap is a short hop, a press just before landing is buffered, and a jump just after running off a ledge still works (coyote time)",
+  "scene": "Scenes/Main.scene",
+  "actions": {
+    "left": [
+      "key.a",
+      "key.left",
+      "pad.dpadLeft"
+    ],
+    "right": [
+      "key.d",
+      "key.right",
+      "pad.dpadRight"
+    ],
+    "jump": [
+      "key.space",
+      "pad.south"
+    ]
+  },
+  "steps": [
+    {
+      "frames": 10
+    },
+    {
+      "note": "Hold jump: the full 3.2 m (with the hang at the apex)."
+    },
+    {
+      "action": "jump",
+      "duration": 0.6
+    },
+    {
+      "frames": 70
+    },
+    {
+      "assert": {
+        "label": "a held jump rises the full height",
+        "entity": "Player",
+        "component": "PlatformerPlayer",
+        "field": "lastJumpHeight",
+        "min": 3.0,
+        "max": 3.3
+      }
+    },
+    {
+      "assert": {
+        "label": "back on the ground",
+        "entity": "Player",
+        "component": "PlatformerPlayer",
+        "field": "isGrounded",
+        "equals": true
+      }
+    },
+    {
+      "note": "Tap jump: letting go early cuts the jump short."
+    },
+    {
+      "action": "jump"
+    },
+    {
+      "frames": 50
+    },
+    {
+      "assert": {
+        "label": "a tapped jump is a short hop",
+        "entity": "Player",
+        "component": "PlatformerPlayer",
+        "field": "lastJumpHeight",
+        "min": 0.3,
+        "max": 1.0
+      }
+    },
+    {
+      "assert": {
+        "label": "two jumps so far",
+        "entity": "Player",
+        "component": "PlatformerPlayer",
+        "field": "jumps",
+        "equals": 2
+      }
+    },
+    {
+      "note": "Jump, then press again a few frames before landing: the press is remembered."
+    },
+    {
+      "action": "jump",
+      "duration": 0.45
+    },
+    {
+      "frames": 42
+    },
+    {
+      "action": "jump",
+      "duration": 0.45
+    },
+    {
+      "frames": 5
+    },
+    {
+      "assert": {
+        "label": "the early press jumped on landing",
+        "entity": "Player",
+        "component": "PlatformerPlayer",
+        "field": "bufferedJumps",
+        "equals": 1
+      }
+    },
+    {
+      "assert": {
+        "label": "four jumps so far",
+        "entity": "Player",
+        "component": "PlatformerPlayer",
+        "field": "jumps",
+        "equals": 4
+      }
+    },
+    {
+      "assert": {
+        "label": "in the air again",
+        "entity": "Player",
+        "component": "PlatformerPlayer",
+        "field": "isGrounded",
+        "equals": false
+      }
+    },
+    {
+      "frames": 60
+    },
+    {
+      "note": "Run right, jump onto the step, run off its far edge and press jump a few frames after leaving it."
+    },
+    {
+      "action": "right",
+      "down": true
+    },
+    {
+      "frames": 43
+    },
+    {
+      "action": "jump",
+      "duration": 0.45
+    },
+    {
+      "frames": 60
+    },
+    {
+      "assert": {
+        "label": "on the step",
+        "entity": "Player",
+        "field": "position.y",
+        "min": 3.9,
+        "max": 4.1
+      }
+    },
+    {
+      "frames": 5
+    },
+    {
+      "action": "jump",
+      "duration": 0.45
+    },
+    {
+      "frames": 10
+    },
+    {
+      "assert": {
+        "label": "jumped in the air off the ledge (coyote time)",
+        "entity": "Player",
+        "component": "PlatformerPlayer",
+        "field": "coyoteJumps",
+        "equals": 1
+      }
+    },
+    {
+      "assert": {
+        "label": "rising from the ledge's height",
+        "entity": "Player",
+        "field": "position.y",
+        "min": 4.5
+      }
+    },
+    {
+      "action": "right",
+      "down": false
+    },
+    {
+      "frames": 60
+    },
+    {
+      "assert": {
+        "label": "never fell or died",
+        "entity": "Player",
+        "component": "PlatformerPlayer",
+        "field": "deaths",
+        "equals": 0
+      }
+    }
+  ]
+}

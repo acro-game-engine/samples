@@ -1,0 +1,128 @@
+{
+  "format": "Acro.Playtest",
+  "version": 1,
+  "name": "Hazards and checkpoints: the spikes send the player back to the start, and after the checkpoint a fall into the pit respawns there",
+  "scene": "Scenes/Main.scene",
+  "actions": {
+    "left": [
+      "key.a",
+      "key.left",
+      "pad.dpadLeft"
+    ],
+    "right": [
+      "key.d",
+      "key.right",
+      "pad.dpadRight"
+    ],
+    "jump": [
+      "key.space",
+      "pad.south"
+    ]
+  },
+  "steps": [
+    {
+      "frames": 1
+    },
+    {
+      "note": "Run into the spikes without jumping."
+    },
+    {
+      "action": "right",
+      "down": true
+    },
+    {
+      "frames": 60
+    },
+    {
+      "action": "right",
+      "down": false
+    },
+    {
+      "frames": 5
+    },
+    {
+      "assert": {
+        "label": "the spikes killed the player",
+        "entity": "Player",
+        "component": "PlatformerPlayer",
+        "field": "deaths",
+        "equals": 1
+      }
+    },
+    {
+      "assert": {
+        "label": "back at the start",
+        "entity": "Player",
+        "field": "position.x",
+        "min": 2.8,
+        "max": 4.5
+      }
+    },
+    {
+      "frames": 20
+    },
+    {
+      "action": "right",
+      "down": true
+    },
+    {
+      "frames": 43
+    },
+    {
+      "action": "jump",
+      "duration": 0.45
+    },
+    {
+      "frames": 114
+    },
+    {
+      "assert": {
+        "label": "touched the checkpoint",
+        "entity": "Checkpoint",
+        "component": "Checkpoint",
+        "field": "reached",
+        "equals": true
+      }
+    },
+    {
+      "note": "Run into the pit without jumping, then let go."
+    },
+    {
+      "frames": 18
+    },
+    {
+      "action": "right",
+      "down": false
+    },
+    {
+      "frames": 50
+    },
+    {
+      "assert": {
+        "label": "fell into the pit and respawned",
+        "entity": "Player",
+        "component": "PlatformerPlayer",
+        "field": "deaths",
+        "equals": 2
+      }
+    },
+    {
+      "assert": {
+        "label": "respawned at the checkpoint",
+        "entity": "Player",
+        "field": "position.x",
+        "min": 18,
+        "max": 19.5
+      }
+    },
+    {
+      "assert": {
+        "label": "on the ground there",
+        "entity": "Player",
+        "field": "position.y",
+        "min": 1.9,
+        "max": 2.1
+      }
+    }
+  ]
+}

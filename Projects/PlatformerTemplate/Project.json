@@ -1,0 +1,25 @@
+{
+  "build" : {
+    "scenes" : [
+      "Scenes/Main.scene"
+    ]
+  },
+  "format" : "Acro.Project",
+  "game" : {
+    "package" : ".",
+    "target" : "PlatformerTemplate"
+  },
+  "name" : "Platformer",
+  "runtime" : {
+    "physics" : {
+      "gravity2D" : [
+        0,
+        -40
+      ]
+    },
+    "window" : {
+      "title" : "Platformer"
+    }
+  },
+  "version" : 1
+}
