@@ -31,8 +31,8 @@ final class Weather9AScene: DemoScene {
     private var cameraEntity = Entity.invalid
     private var postEntity = Entity.invalid
     private var volumeEntity = Entity.invalid
-    private var look: PostProcessSettings
-    private var presetIndex: Int
+    private var look = PostProcessSettings()
+    private var presetIndex = 0
     private static let presets = ["rain", "storm", "snow", "clear"]
     private let view: String
 
@@ -162,7 +162,14 @@ final class Weather9AScene: DemoScene {
         if let clip { world.add(Animator(targets: bones, restPose: rig.restPose, clip: clip), to: root) }
     }
 
-    var initialView: OrbitView { OrbitView(yaw: 0.3, pitch: 0.12, distance: 8.5, target: Vec3(-0.5, 0.6, -2)) }
+    var initialView: OrbitView {
+        switch view {
+        // Under the roof, looking at the dry pair.
+        case "shelter": OrbitView(yaw: 0, pitch: 0.12, distance: 3, target: Vec3(-6.4, 1.3, 0.5))
+        case "characters": OrbitView(yaw: 0.6, pitch: 0.1, distance: 3.2, target: Vec3(-2.1, 0.9, 1.7))
+        default: OrbitView(yaw: 0.3, pitch: 0.12, distance: 8.5, target: Vec3(-0.5, 0.6, -2))
+        }
+    }
 
     var status: String {
         let lens = String(format: "%.2f", sceneRenderer.weatherLensWetness)
