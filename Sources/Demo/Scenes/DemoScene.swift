@@ -136,4 +136,5 @@ extension DemoScene {
     CharactersScene.self,
     WorldScene.self,
     TownScene.self,
+    Brain7BScene.self,
 ]
