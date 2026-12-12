@@ -1,0 +1,5 @@
+{
+  "parts": [
+    {"name": "Cap", "shape": "hemisphere", "size": [0.168, 0.11, 0.212], "position": [0, 0.203, -0.022], "rotation": [-8, 0, 0], "color": [0.16, 0.1, 0.06], "roughness": 0.9}
+  ]
+}

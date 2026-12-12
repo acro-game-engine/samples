@@ -26,7 +26,7 @@ enum Template9B: String, CaseIterable, CustomStringConvertible {
     /// The script types the game target declares, in the order the registry sorts them.
     @MainActor var scripts: [any Script.Type] {
         switch self {
-        case .action: [ActionPlayer.self]
+        case .action: [ActionHero.self, Grunt.self]
         case .platformer: [Checkpoint.self, Collectible.self, Goal.self, Hazard.self, PlatformerPlayer.self]
         }
     }

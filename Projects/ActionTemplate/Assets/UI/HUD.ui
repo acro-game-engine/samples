@@ -1,0 +1,101 @@
+{
+  "theme": "game",
+  "values": {
+    "health": 150,
+    "maxHealth": 150,
+    "enemies": 3,
+    "ammo": 8,
+    "magazine": 8,
+    "shockwave": "Ready",
+    "message": "",
+    "menu.mainMenuScene": "Scenes/Title.scene"
+  },
+  "widgets": [
+    {
+      "id": "status",
+      "type": "vstack",
+      "anchor": "topLeft",
+      "offset": [
+        24,
+        20
+      ],
+      "spacing": 6,
+      "align": "start"
+    },
+    {
+      "id": "healthLabel",
+      "type": "label",
+      "parent": "status",
+      "text": "Health {health} / {maxHealth}",
+      "shadow": true
+    },
+    {
+      "id": "health",
+      "type": "bar",
+      "parent": "status",
+      "width": 260,
+      "max": 150,
+      "maxBind": "maxHealth",
+      "kind": "health",
+      "bind": "health"
+    },
+    {
+      "id": "enemies",
+      "type": "label",
+      "anchor": "topRight",
+      "offset": [
+        24,
+        20
+      ],
+      "text": "Enemies left: {enemies}",
+      "fontSize": 24,
+      "shadow": true
+    },
+    {
+      "id": "loadout",
+      "type": "vstack",
+      "anchor": "bottomLeft",
+      "offset": [
+        24,
+        20
+      ],
+      "spacing": 4,
+      "align": "start"
+    },
+    {
+      "id": "ammo",
+      "type": "label",
+      "parent": "loadout",
+      "text": "Blaster {ammo} / {magazine}   (K, right trigger)",
+      "shadow": true
+    },
+    {
+      "id": "ability",
+      "type": "label",
+      "parent": "loadout",
+      "text": "Shockwave: {shockwave}   (Q, pad north)",
+      "shadow": true
+    },
+    {
+      "id": "melee",
+      "type": "label",
+      "parent": "loadout",
+      "text": "Sword   (J / left mouse, pad west)",
+      "shadow": true
+    },
+    {
+      "id": "message",
+      "type": "label",
+      "anchor": "center",
+      "offset": [
+        0,
+        -120
+      ],
+      "text": "{message}",
+      "fontSize": 44,
+      "textAlign": "center",
+      "shadow": true,
+      "visibleWhen": "message"
+    }
+  ]
+}

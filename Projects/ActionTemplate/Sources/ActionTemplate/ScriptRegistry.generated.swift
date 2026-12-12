@@ -7,5 +7,7 @@ import Engine
 public func acroRegisterDiscoveredScripts(_ module: UnsafeMutableRawPointer) -> Int32 {
     GameModule.register(module) { game in
         if game.name.isEmpty { game.name = "ActionTemplate" }
+        game.discoveredScript(ActionHero.self)
+        game.discoveredScript(Grunt.self)
     }
 }

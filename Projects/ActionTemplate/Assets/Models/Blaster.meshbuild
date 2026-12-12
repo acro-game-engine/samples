@@ -1,0 +1,8 @@
+{
+  "parts": [
+    {"name": "Body", "shape": "box", "size": [0.06, 0.09, 0.24], "position": [0, 0.03, 0.06], "bevel": 0.012, "color": [0.2, 0.22, 0.26], "metallic": 0.6, "roughness": 0.4},
+    {"name": "Barrel", "shape": "cylinder", "size": [0.035, 0.16, 0.035], "position": [0, 0.045, 0.24], "rotation": [90, 0, 0], "color": [0.12, 0.12, 0.14], "metallic": 0.8, "roughness": 0.3},
+    {"name": "Grip", "shape": "box", "size": [0.04, 0.11, 0.05], "position": [0, -0.04, 0], "rotation": [-12, 0, 0], "bevel": 0.008, "color": [0.15, 0.1, 0.08], "roughness": 0.8},
+    {"name": "Cell", "shape": "box", "size": [0.065, 0.03, 0.08], "position": [0, 0.085, 0.04], "color": [0.2, 0.8, 1.0], "glow": [0.2, 0.8, 1.0], "glowStrength": 2}
+  ]
+}

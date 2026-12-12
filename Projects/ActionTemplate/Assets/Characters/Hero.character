@@ -1,0 +1,28 @@
+{
+  "template": "humanoid",
+  "style": "realistic",
+  "colors": {
+    "skin": [0.85, 0.66, 0.52],
+    "body": [0.2, 0.3, 0.55],
+    "legs": [0.2, 0.18, 0.16],
+    "accent": [0.75, 0.6, 0.25],
+    "eyes": [0.25, 0.4, 0.3]
+  },
+  "attachments": [
+    {"name": "Sword", "bone": "hand.R", "asset": "Models/Sword.meshbuild", "position": [0, -0.07, 0.02], "rotation": [90, 0, 0]},
+    {"name": "Blaster", "bone": "hand.L", "asset": "Models/Blaster.meshbuild", "position": [0, -0.06, 0.03]},
+    {"name": "Hair", "bone": "head", "asset": "Models/HairCap.meshbuild", "groom": "Grooms/Hair.groom"}
+  ],
+  "ragdoll": {},
+  "ik": {"footPlacement": true, "lookAt": true},
+  "cloth": {"cape": "Cloth/Cape.cloth"},
+  "combat": {
+    "health": 150,
+    "team": "players",
+    "hitboxes": [
+      {"name": "Sword", "state": "attack", "bone": "hand.R", "start": 0.2, "end": 0.65,
+       "shape": {"kind": "capsule", "radius": 0.16, "from": [0, -0.07, 0.1], "to": [0, -0.07, 1.05]},
+       "damage": {"amount": 34, "type": "slash", "knockback": 3}}
+    ]
+  }
+}

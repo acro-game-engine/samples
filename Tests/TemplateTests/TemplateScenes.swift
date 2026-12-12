@@ -161,7 +161,114 @@ struct Template9BScenes {
     }
 }
 
+// MARK: Action
+
 @MainActor
 enum ActionSceneWriter {
-    static func write() throws {}
+    /// The hero starts at the south end of the arena facing north (-Z), the grunts spread out
+    /// ahead of it, nearest first.
+    static let heroStart = Vec3(0, 0, 9)
+    static let grunts: [Vec3] = [Vec3(-2.5, 0, 1), Vec3(3, 0, -3), Vec3(0, 0, -9)]
+    /// Arena.meshbuild's solid parts as boxes (center, half size): floor, walls, pillars, crates.
+    static let solids: [(name: String, center: Vec3, half: Vec3, yaw: Float)] = [
+        ("Floor", Vec3(0, -0.25, 0), Vec3(16, 0.25, 16), 0),
+        ("Wall North", Vec3(0, 0.7, -15.5), Vec3(16, 0.7, 0.5), 0), ("Wall South", Vec3(0, 0.7, 15.5), Vec3(16, 0.7, 0.5), 0),
+        ("Wall West", Vec3(-15.5, 0.7, 0), Vec3(0.5, 0.7, 15), 0), ("Wall East", Vec3(15.5, 0.7, 0), Vec3(0.5, 0.7, 15), 0),
+        ("Pillar", Vec3(-8, 1.75, -8), Vec3(0.6, 1.75, 0.6), 0), ("Pillar 2", Vec3(8, 1.75, -8), Vec3(0.6, 1.75, 0.6), 0),
+        ("Pillar 3", Vec3(-8, 1.75, 8), Vec3(0.6, 1.75, 0.6), 0), ("Pillar 4", Vec3(8, 1.75, 8), Vec3(0.6, 1.75, 0.6), 0),
+        ("Crate", Vec3(11, 0.6, 2), Vec3(0.6, 0.6, 0.6), 20), ("Crate 2", Vec3(-11, 0.5, -1), Vec3(0.5, 0.5, 0.5), -15),
+    ]
+
+    static func write() throws {
+        let template = Template9B.action
+        try writeStarterFiles(in: template.folder.appendingPathComponent("Assets", isDirectory: true))
+        let database = try TemplateSceneWriter.database(for: template)
+        let project = database.project
+        try writeArena(database: database, project: project)
+        try writeTitle(database: database, project: project)
+    }
+
+    /// The builder files made from the engine's presets, written once (edit them afterwards):
+    /// the cape, the haircut and the title screen.
+    static func writeStarterFiles(in assets: URL) throws {
+        func write(_ data: Data, to path: String) throws {
+            let url = assets.appendingPathComponent(path)
+            guard !FileManager.default.fileExists(atPath: url.path) else { return }
+            try FileManager.default.createDirectory(at: url.deletingLastPathComponent(), withIntermediateDirectories: true)
+            try data.write(to: url, options: .atomic)
+        }
+        var cape = try #require(ClothProfile.preset("cape"))
+        cape.color = Vec3(0.55, 0.08, 0.1)
+        try write(try AssetJSON.encode(cape), to: "Cloth/Cape.cloth")
+        let hair = try #require(GroomBuild.preset("shortCrop"))
+        try write(try AssetJSON.encode(hair), to: "Grooms/Hair.groom")
+        var title = try #require(UIBuild.preset("mainMenu"))
+        title.values["menu.title"] = .string("Action")
+        title.values["menu.newGameScene"] = .string("Scenes/Arena.scene")
+        try write(try AssetJSON.encode(title), to: "UI/Title.ui")
+    }
+
+    static func lighting(in world: World) {
+        world.spawn(Name("Sun"), Transform(rotation: Quat(angle: 0.7, axis: Vec3(0, 1, 0)) * Quat(angle: -0.85, axis: Vec3(1, 0, 0))),
+                    DirectionalLight(color: Vec3(1, 0.96, 0.9), intensity: 2.2, castsShadows: true))
+        world.spawn(Name("Environment"), Transform(),
+                    SceneEnvironment(skyColor: Vec3(0.5, 0.62, 0.8), groundColor: Vec3(0.2, 0.17, 0.14), ambientIntensity: 0.6))
+    }
+
+    /// The arena's model and a static box collider for each of its solid parts.
+    static func arena(in world: World, database: AssetDatabase) throws {
+        try TemplateSceneWriter.place("Models/Arena.meshbuild", in: world, database: database, name: "Arena")
+        let colliders = world.spawn(Name("Arena Colliders"), Transform())
+        for solid in solids {
+            let box = world.spawn(Name(solid.name), Transform(position: solid.center, rotation: Quat(angle: solid.yaw * .pi / 180, axis: Vec3(0, 1, 0))),
+                                  Collider(.box(halfExtents: solid.half)))
+            _ = world.setParent(box, to: colliders)
+        }
+    }
+
+    static func writeArena(database: AssetDatabase, project: Project) throws {
+        let world = TemplateSceneWriter.newWorld()
+        world.spawn(Name("Main Camera"), Transform(position: heroStart + Vec3(0, 2.5, 5)), Camera(fovY: 1.0, near: 0.05, far: 300))
+        lighting(in: world)
+        try arena(in: world, database: database)
+
+        // The hero faces north (-Z), toward the grunts.
+        let hero = try TemplateSceneWriter.place("Characters/Hero.character", in: world, database: database, name: "Hero",
+                                                 at: heroStart, rotation: Quat(angle: .pi, axis: Vec3(0, 1, 0)))
+        world.add(CharacterController(radius: 0.35, height: 1.8), to: hero)
+        world.add(Weapon(weapon: "Weapons/Blaster.weapon", reserve: -1, aimHeight: 1.35, playerInput: false, useCamera: false), to: hero)
+        world.add(Caster(abilities: [KnownAbility("Abilities/Shockwave.ability")], player: true), to: hero)
+        world.add(ActionHero(), to: hero)
+        let heroRef = TemplateSceneWriter.reference(hero, in: world)
+
+        for (i, position) in grunts.enumerated() {
+            let grunt = try TemplateSceneWriter.place("Characters/Grunt.character", in: world, database: database, name: "Grunt \(i + 1)",
+                                                      at: position)
+            world.add(CharacterController(radius: 0.4, height: 1.7), to: grunt)
+            world.add(BehaviorTreeRunner(tree: "AI/Grunt.behavior", target: heroRef), to: grunt)
+            world.add(Grunt(), to: grunt)
+        }
+
+        // A third-person camera behind the hero; the mouse and right stick orbit it.
+        world.spawn(Name("Camera Rig"), Transform(),
+                    CameraRig(mode: .thirdPerson, target: heroRef, targetOffset: Vec3(0, 1.5, 0), distance: 5, pitch: 18,
+                              autoRecenter: false))
+        world.spawn(Name("HUD"), Transform(), UILayoutPlayer(layout: "UI/HUD.ui"))
+        try TemplateSceneWriter.save(world, to: "Scenes/Arena.scene", in: project)
+    }
+
+    /// The title screen: the main menu (New Game loads the arena) over the hero in the arena.
+    static func writeTitle(database: AssetDatabase, project: Project) throws {
+        let world = TemplateSceneWriter.newWorld()
+        let eye = Vec3(1.6, 1.5, 3.2), look = Vec3(0, 1.1, 0)
+        // A camera's view matrix is the inverse of its transform.
+        world.spawn(Name("Main Camera"), Transform(matrix: Mat4.lookAt(eye: eye, target: look).inverse),
+                    Camera(fovY: 0.8, near: 0.05, far: 300))
+        lighting(in: world)
+        try arena(in: world, database: database)
+        try TemplateSceneWriter.place("Characters/Hero.character", in: world, database: database, name: "Hero",
+                                      rotation: Quat(angle: 0.35, axis: Vec3(0, 1, 0)))
+        world.spawn(Name("Main Menu"), Transform(), UILayoutPlayer(layout: "UI/Title.ui", focus: true))
+        try TemplateSceneWriter.save(world, to: "Scenes/Title.scene", in: project)
+    }
 }

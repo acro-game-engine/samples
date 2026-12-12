@@ -1,0 +1,5 @@
+# Import cache, exported builds and SwiftPM's build of the game code, rebuilt from the sources.
+/Library/
+/Build/
+/.build/
+/.swiftpm/

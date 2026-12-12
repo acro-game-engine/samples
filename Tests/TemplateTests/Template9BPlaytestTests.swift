@@ -20,6 +20,31 @@ struct Template9BPlaytestTests {
         }
     }
 
+    /// Every file in the project imports without errors (what opening it in the editor does).
+    @Test(arguments: Template9B.allCases)
+    func everyAssetImports9B(_ template: Template9B) throws {
+        let database = AssetDatabase(project: try Project.open(at: template.folder))
+        let report = database.refresh()
+        #expect(database.waitForAll())
+        #expect(report.errors.isEmpty, "\(template): \(report.errors)")
+        #expect(report.createdSidecars.isEmpty, "\(template) is missing .meta files: \(report.createdSidecars)")
+        for scene in try #require(Project.open(at: template.folder).settings.build?.scenes) {
+            #expect(database.id(forPath: scene) != nil, "\(template): no \(scene)")
+        }
+    }
+
+    /// The action template's title screen: New Game (a menu button, which headless playtests can't
+    /// click) loads the arena, and the pause menu's Main Menu comes back to the title.
+    @Test func actionMenusLinkTheScenes9B() throws {
+        let project = try Project.open(at: Template9B.action.folder)
+        let title = try AssetJSON.decoder().decode(UIBuild.self, from: Data(contentsOf: project.url(forAssetPath: "UI/Title.ui")))
+        #expect(title.values["menu.newGameScene"] == .string("Scenes/Arena.scene"))
+        #expect(title.widgets.contains { $0.event == "menu.newGame" })
+        let hud = try AssetJSON.decoder().decode(UIBuild.self, from: Data(contentsOf: project.url(forAssetPath: "UI/HUD.ui")))
+        #expect(hud.values["menu.mainMenuScene"] == .string("Scenes/Title.scene"))
+        #expect(project.settings.build?.scenes == ["Scenes/Title.scene", "Scenes/Arena.scene"])
+    }
+
     /// The scripts the test registers are the ones the generated registry registers.
     @Test(arguments: Template9B.allCases)
     func scriptsMatchTheRegistry(_ template: Template9B) throws {
@@ -46,10 +71,13 @@ struct Template9BPlaytestTests {
         var steps: [PlaytestStep] = []
         func sample() {
             for field in fields {
-                let parts = field.split(separator: ":").map(String.init)
+                // "Entity@Component:field", "Component:field" or "position.x".
+                let at = field.split(separator: "@", maxSplits: 1).map(String.init)
+                let (who, path) = at.count == 2 ? (at[0], at[1]) : (entity, field)
+                let parts = path.split(separator: ":").map(String.init)
                 let assertion = parts.count == 2
-                    ? PlaytestAssertion(label: "probe \(field)", entity: entity, component: parts[0], field: parts[1], min: -1e12)
-                    : PlaytestAssertion(label: "probe \(field)", entity: entity, field: field, min: -1e12)
+                    ? PlaytestAssertion(label: "probe \(field)", entity: who, component: parts[0], field: parts[1], min: -1e12)
+                    : PlaytestAssertion(label: "probe \(field)", entity: who, field: path, min: -1e12)
                 steps.append(.assert(assertion))
             }
         }

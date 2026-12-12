@@ -1,0 +1,24 @@
+{
+  "name": "Shockwave",
+  "description": "A blast in front of you that knocks enemies back.",
+  "school": "arcane",
+  "cooldown": 5,
+  "gcdCategory": "none",
+  "range": 5,
+  "targeting": {
+    "type": "cone",
+    "angle": 120,
+    "affects": "enemies"
+  },
+  "lineOfSight": false,
+  "effects": [
+    {
+      "type": "damage",
+      "amount": 25
+    },
+    {
+      "type": "knockback",
+      "distance": 2.5
+    }
+  ]
+}
