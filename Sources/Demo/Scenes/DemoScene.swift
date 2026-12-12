@@ -143,4 +143,5 @@ extension DemoScene {
     Brain7BScene.self,
     Steam7CScene.self,
     ScreenSpace8AScene.self,
+    Face8CScene.self,
 ]
