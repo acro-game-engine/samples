@@ -1,0 +1,64 @@
+{
+  "root": "root",
+  "speed": 3.2,
+  "turnSpeed": 0,
+  "nodes": [
+    {
+      "id": "root",
+      "type": "selector",
+      "children": [
+        "fight",
+        "hunt",
+        "idle"
+      ]
+    },
+    {
+      "id": "fight",
+      "type": "sequence",
+      "name": "Hit the target when close",
+      "memory": false,
+      "children": [
+        "close",
+        "attack"
+      ]
+    },
+    {
+      "id": "close",
+      "type": "withinRange",
+      "range": 1.4
+    },
+    {
+      "id": "attack",
+      "type": "attack",
+      "range": 1.4,
+      "damage": 0,
+      "cooldown": 1.6,
+      "animation": "attack"
+    },
+    {
+      "id": "hunt",
+      "type": "sequence",
+      "name": "Chase what is near",
+      "memory": false,
+      "children": [
+        "near",
+        "chase"
+      ]
+    },
+    {
+      "id": "near",
+      "type": "withinRange",
+      "range": 14
+    },
+    {
+      "id": "chase",
+      "type": "chase",
+      "stopDistance": 1.0
+    },
+    {
+      "id": "idle",
+      "type": "wait",
+      "seconds": 0.5
+    }
+  ]
+}

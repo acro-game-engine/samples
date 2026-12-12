@@ -1,0 +1,2768 @@
+{
+  "entities" : [
+    {
+      "components" : {
+        "Camera" : {
+          "clearColor" : [0, 0, 0, 1],
+          "far" : 300,
+          "fovY" : 0.8,
+          "isActive" : true,
+          "near" : 0.05,
+          "postFX" : "",
+          "reversedZ" : false
+        },
+        "Name" : {
+          "value" : "Main Camera"
+        },
+        "Transform" : {
+          "position" : [1.6, 1.5, 3.2],
+          "rotation" : [-0.05415328, 0.22939698, 0.012783854, 0.97174126],
+          "scale" : [0.99999994, 0.9999999, 0.99999994]
+        }
+      },
+      "id" : 0,
+      "uid" : "f24f7b988ebf5794a308f37c50b18fca"
+    },
+    {
+      "components" : {
+        "DirectionalLight" : {
+          "cascadeBlend" : 0.1,
+          "cascadeSplitLambda" : 0.9,
+          "castsShadows" : true,
+          "color" : [1, 0.96, 0.9],
+          "contactShadowLength" : 0.05,
+          "intensity" : 2.2,
+          "shadowBias" : 0.0005,
+          "shadowDistance" : 60,
+          "shadowExtent" : 30,
+          "shadowNormalOffset" : 1
+        },
+        "Name" : {
+          "value" : "Sun"
+        },
+        "Transform" : {
+          "position" : [0, 0, 0],
+          "rotation" : [-0.3873229, 0.3123932, 0.14138389, 0.855805],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 1,
+      "uid" : "87803fbf9b9eafe63c752267542a691b"
+    },
+    {
+      "components" : {
+        "Name" : {
+          "value" : "Environment"
+        },
+        "SceneEnvironment" : {
+          "ambientIntensity" : 0.6,
+          "environmentIntensity" : 1,
+          "environmentRotation" : 0,
+          "fogBaseHeight" : 0,
+          "fogColor" : [0.62, 0.7, 0.82],
+          "fogDensity" : 0,
+          "fogHeightFalloff" : 0,
+          "groundColor" : [0.2, 0.17, 0.14],
+          "imageBasedLighting" : true,
+          "proceduralSky" : {
+            "groundColor" : [0.13, 0.12, 0.11],
+            "horizonColor" : [0.55, 0.62, 0.74],
+            "sunGlow" : 0.5,
+            "sunIntensity" : 40,
+            "sunSize" : 0.012,
+            "zenithColor" : [0.12, 0.26, 0.62]
+          },
+          "sky" : "color",
+          "skyColor" : [0.5, 0.62, 0.8],
+          "skyProfile" : "",
+          "volumetricFog" : {
+            "anisotropy" : 0.5,
+            "enabled" : false,
+            "intensity" : 1,
+            "localLights" : true,
+            "maxDistance" : 100,
+            "steps" : 32
+          },
+          "wind" : {
+            "direction" : [1, 0, 0.35],
+            "gustiness" : 0.5,
+            "strength" : 0.5
+          }
+        },
+        "Transform" : {
+          "position" : [0, 0, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 2,
+      "uid" : "544db64bdf1df2efaff12aa67cd0a82a"
+    },
+    {
+      "components" : {
+        "Name" : {
+          "value" : "Arena"
+        },
+        "PhysicsSurface" : {
+          "material" : "stone"
+        },
+        "PrefabInstance" : {
+          "entities" : {
+            "0503eae0d527ddc838f248ba5eb2f617" : {
+              "$ref" : "694e77d3b8f1537fa95212ebef88e104"
+            },
+            "26d65e6094df3494cc0477c7c40ba3e8" : {
+              "$ref" : "d30205da86be8864a50a880d087f4d5e"
+            },
+            "396ac7f8b9ebe2f8f0ef35548acc1a3a" : {
+              "$ref" : "6ddcf7b4dc5b5e172fb45bfb53fa9867"
+            },
+            "61b312d5539b9066f9c091390b7676b7" : {
+              "$ref" : "156d4a72d705e475318b87f80035a8e6"
+            },
+            "64d99aef1f0beac29b0102d32ead45bd" : {
+              "$ref" : "54bec365e519adf6f1e35a175d1a0634"
+            },
+            "6fae97cc8b3d43f30c8cd9516a5170a1" : {
+              "$ref" : "d4a4d40b09e04559a5b449312155f34e"
+            },
+            "78be4a3bff111fa63d855c5e4025bb8c" : {
+              "$ref" : "0432fb8bdcbcd8ab94f34bcdda1b4a62"
+            },
+            "abb1c6ec8eb345d360834875c05b76a2" : {
+              "$ref" : "ec6b82cf8d224c687352417f86a240ce"
+            },
+            "d7ebec8334b33a12621ddaeb0bfc1b3c" : {
+              "$ref" : "e686995697cb77e5f097a64a25549051"
+            },
+            "dbb77b106d14463ae62532970e218eb8" : {
+              "$ref" : "f23ff224645a4568d6a6276e1eaa8212"
+            },
+            "f000d5829a0b679e6f6ce3736c2bdb20" : {
+              "$ref" : "4be2a93d83d782b9cee2b5370c3db4ca"
+            },
+            "f4893a2015cd5a58eaa6285801d372e5" : {
+              "$ref" : "b570b4b947bce117520c5ecd429a47bf"
+            }
+          },
+          "overrides" : [],
+          "prefab" : "asset:6869ee2c2dbbe1cb7835c5d98788aede"
+        },
+        "Transform" : {
+          "position" : [0, 0, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 3,
+      "uid" : "4be2a93d83d782b9cee2b5370c3db4ca"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:6869ee2c2dbbe1cb7835c5d98788aede#material/Floor",
+          "mesh" : "asset:6869ee2c2dbbe1cb7835c5d98788aede#mesh/Floor",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Floor"
+        },
+        "Transform" : {
+          "position" : [0, -0.25, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 4,
+      "parent" : 3,
+      "uid" : "54bec365e519adf6f1e35a175d1a0634"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:6869ee2c2dbbe1cb7835c5d98788aede#material/Wall North",
+          "mesh" : "asset:6869ee2c2dbbe1cb7835c5d98788aede#mesh/Wall North",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Wall North"
+        },
+        "Transform" : {
+          "position" : [0, 0.7, -15.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 5,
+      "parent" : 3,
+      "uid" : "d30205da86be8864a50a880d087f4d5e"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:6869ee2c2dbbe1cb7835c5d98788aede#material/Wall South",
+          "mesh" : "asset:6869ee2c2dbbe1cb7835c5d98788aede#mesh/Wall South",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Wall South"
+        },
+        "Transform" : {
+          "position" : [0, 0.7, 15.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 6,
+      "parent" : 3,
+      "uid" : "d4a4d40b09e04559a5b449312155f34e"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:6869ee2c2dbbe1cb7835c5d98788aede#material/Wall West",
+          "mesh" : "asset:6869ee2c2dbbe1cb7835c5d98788aede#mesh/Wall West",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Wall West"
+        },
+        "Transform" : {
+          "position" : [-15.5, 0.7, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 7,
+      "parent" : 3,
+      "uid" : "e686995697cb77e5f097a64a25549051"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:6869ee2c2dbbe1cb7835c5d98788aede#material/Wall East",
+          "mesh" : "asset:6869ee2c2dbbe1cb7835c5d98788aede#mesh/Wall East",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Wall East"
+        },
+        "Transform" : {
+          "position" : [15.5, 0.7, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 8,
+      "parent" : 3,
+      "uid" : "f23ff224645a4568d6a6276e1eaa8212"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:6869ee2c2dbbe1cb7835c5d98788aede#material/Pillar",
+          "mesh" : "asset:6869ee2c2dbbe1cb7835c5d98788aede#mesh/Pillar",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Pillar"
+        },
+        "Transform" : {
+          "position" : [-8, 1.75, -8],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 9,
+      "parent" : 3,
+      "uid" : "694e77d3b8f1537fa95212ebef88e104"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:6869ee2c2dbbe1cb7835c5d98788aede#material/Pillar 2",
+          "mesh" : "asset:6869ee2c2dbbe1cb7835c5d98788aede#mesh/Pillar 2",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Pillar 2"
+        },
+        "Transform" : {
+          "position" : [8, 1.75, -8],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 10,
+      "parent" : 3,
+      "uid" : "156d4a72d705e475318b87f80035a8e6"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:6869ee2c2dbbe1cb7835c5d98788aede#material/Pillar 3",
+          "mesh" : "asset:6869ee2c2dbbe1cb7835c5d98788aede#mesh/Pillar 3",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Pillar 3"
+        },
+        "Transform" : {
+          "position" : [-8, 1.75, 8],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 11,
+      "parent" : 3,
+      "uid" : "ec6b82cf8d224c687352417f86a240ce"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:6869ee2c2dbbe1cb7835c5d98788aede#material/Pillar 4",
+          "mesh" : "asset:6869ee2c2dbbe1cb7835c5d98788aede#mesh/Pillar 4",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Pillar 4"
+        },
+        "Transform" : {
+          "position" : [8, 1.75, 8],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 12,
+      "parent" : 3,
+      "uid" : "0432fb8bdcbcd8ab94f34bcdda1b4a62"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:6869ee2c2dbbe1cb7835c5d98788aede#material/Crate",
+          "mesh" : "asset:6869ee2c2dbbe1cb7835c5d98788aede#mesh/Crate",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Crate"
+        },
+        "PhysicsSurface" : {
+          "material" : "wood"
+        },
+        "Transform" : {
+          "position" : [11, 0.6, 2],
+          "rotation" : [0, 0.17364818, 0, 0.9848077],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 13,
+      "parent" : 3,
+      "uid" : "6ddcf7b4dc5b5e172fb45bfb53fa9867"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:6869ee2c2dbbe1cb7835c5d98788aede#material/Crate 2",
+          "mesh" : "asset:6869ee2c2dbbe1cb7835c5d98788aede#mesh/Crate 2",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Crate 2"
+        },
+        "PhysicsSurface" : {
+          "material" : "wood"
+        },
+        "Transform" : {
+          "position" : [-11, 0.5, -1],
+          "rotation" : [0, -0.1305262, 0, 0.9914449],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 14,
+      "parent" : 3,
+      "uid" : "b570b4b947bce117520c5ecd429a47bf"
+    },
+    {
+      "components" : {
+        "Name" : {
+          "value" : "Arena Colliders"
+        },
+        "Transform" : {
+          "position" : [0, 0, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 15,
+      "uid" : "71ef14fd18207b863c9822a3194b3f85"
+    },
+    {
+      "components" : {
+        "Collider" : {
+          "density" : 1000,
+          "friction" : 0.5,
+          "isTrigger" : false,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0, 0],
+          "restitution" : 0,
+          "rotation" : [0, 0, 0, 1],
+          "shape" : {
+            "box" : {
+              "halfExtents" : [16, 0.25, 16]
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Floor"
+        },
+        "Transform" : {
+          "position" : [0, -0.25, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 16,
+      "parent" : 15,
+      "uid" : "c479241dc0e9538bcfd37a623c2133b8"
+    },
+    {
+      "components" : {
+        "Collider" : {
+          "density" : 1000,
+          "friction" : 0.5,
+          "isTrigger" : false,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0, 0],
+          "restitution" : 0,
+          "rotation" : [0, 0, 0, 1],
+          "shape" : {
+            "box" : {
+              "halfExtents" : [16, 0.7, 0.5]
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Wall North"
+        },
+        "Transform" : {
+          "position" : [0, 0.7, -15.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 17,
+      "parent" : 15,
+      "uid" : "4b1c44544da7e4d6c78967970391e8a7"
+    },
+    {
+      "components" : {
+        "Collider" : {
+          "density" : 1000,
+          "friction" : 0.5,
+          "isTrigger" : false,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0, 0],
+          "restitution" : 0,
+          "rotation" : [0, 0, 0, 1],
+          "shape" : {
+            "box" : {
+              "halfExtents" : [16, 0.7, 0.5]
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Wall South"
+        },
+        "Transform" : {
+          "position" : [0, 0.7, 15.5],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 18,
+      "parent" : 15,
+      "uid" : "93dc22dc0120ad36563970e32c245edb"
+    },
+    {
+      "components" : {
+        "Collider" : {
+          "density" : 1000,
+          "friction" : 0.5,
+          "isTrigger" : false,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0, 0],
+          "restitution" : 0,
+          "rotation" : [0, 0, 0, 1],
+          "shape" : {
+            "box" : {
+              "halfExtents" : [0.5, 0.7, 15]
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Wall West"
+        },
+        "Transform" : {
+          "position" : [-15.5, 0.7, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 19,
+      "parent" : 15,
+      "uid" : "8f4e4cb7a14ba5626bd9087633950671"
+    },
+    {
+      "components" : {
+        "Collider" : {
+          "density" : 1000,
+          "friction" : 0.5,
+          "isTrigger" : false,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0, 0],
+          "restitution" : 0,
+          "rotation" : [0, 0, 0, 1],
+          "shape" : {
+            "box" : {
+              "halfExtents" : [0.5, 0.7, 15]
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Wall East"
+        },
+        "Transform" : {
+          "position" : [15.5, 0.7, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 20,
+      "parent" : 15,
+      "uid" : "226f27f66cf53a31462b5b0529125d5e"
+    },
+    {
+      "components" : {
+        "Collider" : {
+          "density" : 1000,
+          "friction" : 0.5,
+          "isTrigger" : false,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0, 0],
+          "restitution" : 0,
+          "rotation" : [0, 0, 0, 1],
+          "shape" : {
+            "box" : {
+              "halfExtents" : [0.6, 1.75, 0.6]
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Pillar"
+        },
+        "Transform" : {
+          "position" : [-8, 1.75, -8],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 21,
+      "parent" : 15,
+      "uid" : "cc84774e430bc0ed23da1cdd02c2894b"
+    },
+    {
+      "components" : {
+        "Collider" : {
+          "density" : 1000,
+          "friction" : 0.5,
+          "isTrigger" : false,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0, 0],
+          "restitution" : 0,
+          "rotation" : [0, 0, 0, 1],
+          "shape" : {
+            "box" : {
+              "halfExtents" : [0.6, 1.75, 0.6]
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Pillar 2"
+        },
+        "Transform" : {
+          "position" : [8, 1.75, -8],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 22,
+      "parent" : 15,
+      "uid" : "2c22d3d1afb9165b60e971fc7dc1848b"
+    },
+    {
+      "components" : {
+        "Collider" : {
+          "density" : 1000,
+          "friction" : 0.5,
+          "isTrigger" : false,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0, 0],
+          "restitution" : 0,
+          "rotation" : [0, 0, 0, 1],
+          "shape" : {
+            "box" : {
+              "halfExtents" : [0.6, 1.75, 0.6]
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Pillar 3"
+        },
+        "Transform" : {
+          "position" : [-8, 1.75, 8],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 23,
+      "parent" : 15,
+      "uid" : "5c2fd2c420c472e068a425ba05aeba41"
+    },
+    {
+      "components" : {
+        "Collider" : {
+          "density" : 1000,
+          "friction" : 0.5,
+          "isTrigger" : false,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0, 0],
+          "restitution" : 0,
+          "rotation" : [0, 0, 0, 1],
+          "shape" : {
+            "box" : {
+              "halfExtents" : [0.6, 1.75, 0.6]
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Pillar 4"
+        },
+        "Transform" : {
+          "position" : [8, 1.75, 8],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 24,
+      "parent" : 15,
+      "uid" : "7c6f2102d85d7c6d39db40bde8bd2763"
+    },
+    {
+      "components" : {
+        "Collider" : {
+          "density" : 1000,
+          "friction" : 0.5,
+          "isTrigger" : false,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0, 0],
+          "restitution" : 0,
+          "rotation" : [0, 0, 0, 1],
+          "shape" : {
+            "box" : {
+              "halfExtents" : [0.6, 0.6, 0.6]
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Crate"
+        },
+        "Transform" : {
+          "position" : [11, 0.6, 2],
+          "rotation" : [0, 0.17364816, 0, 0.9848077],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 25,
+      "parent" : 15,
+      "uid" : "5d9bfc64da364bf75cc4330a6fb83890"
+    },
+    {
+      "components" : {
+        "Collider" : {
+          "density" : 1000,
+          "friction" : 0.5,
+          "isTrigger" : false,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0, 0],
+          "restitution" : 0,
+          "rotation" : [0, 0, 0, 1],
+          "shape" : {
+            "box" : {
+              "halfExtents" : [0.5, 0.5, 0.5]
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Crate 2"
+        },
+        "Transform" : {
+          "position" : [-11, 0.5, -1],
+          "rotation" : [-0, -0.13052619, -0, 0.9914449],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 26,
+      "parent" : 15,
+      "uid" : "597b89249e54bd7509524577dac327d2"
+    },
+    {
+      "components" : {
+        "Animator" : {
+          "events" : [],
+          "fadeDuration" : 0,
+          "fadeElapsed" : 0,
+          "hitboxes" : [
+            {
+              "bone" : "hand.R",
+              "damage" : {
+                "amount" : 34,
+                "knockback" : 3,
+                "type" : "slash"
+              },
+              "end" : 0.65,
+              "name" : "Sword",
+              "shape" : {
+                "from" : [0, -0.07, 0.1],
+                "kind" : "capsule",
+                "radius" : 0.16,
+                "size" : [0.1, 0.1, 0.1],
+                "to" : [0, -0.07, 1.05]
+              },
+              "start" : 0.2,
+              "state" : "attack"
+            }
+          ],
+          "ik" : [
+            {
+              "alignFeet" : true,
+              "legs" : [
+                [
+                  "upperLeg.L",
+                  "lowerLeg.L",
+                  "foot.L"
+                ],
+                [
+                  "upperLeg.R",
+                  "lowerLeg.R",
+                  "foot.R"
+                ]
+              ],
+              "lockFeet" : true,
+              "maxStep" : 0.45,
+              "name" : "Feet",
+              "pelvis" : "hips",
+              "plantHeight" : 0.04,
+              "pole" : [0, 0, 1],
+              "rayHeight" : 0.6,
+              "type" : "footPlacement",
+              "weight" : 1
+            },
+            {
+              "aimAxis" : [0, 0, 1],
+              "bones" : [
+                "spine",
+                "chest",
+                "neck",
+                "head"
+              ],
+              "maxAngle" : 35,
+              "name" : "Look",
+              "type" : "aim",
+              "weight" : 1
+            }
+          ],
+          "isPlaying" : true,
+          "layers" : [],
+          "parameters" : {
+            "attack" : {
+              "trigger" : {
+                "_0" : false
+              }
+            },
+            "die" : {
+              "trigger" : {
+                "_0" : false
+              }
+            },
+            "jump" : {
+              "trigger" : {
+                "_0" : false
+              }
+            },
+            "speed" : {
+              "float" : {
+                "_0" : 0
+              }
+            }
+          },
+          "playbacks" : [],
+          "restPose" : [
+            {
+              "position" : [0, 0.94, 0],
+              "rotation" : [0, 0, 0, 1],
+              "scale" : [1, 1, 1]
+            },
+            {
+              "position" : [0, 0.1, 0],
+              "rotation" : [0, 0, 0, 1],
+              "scale" : [1, 1, 1]
+            },
+            {
+              "position" : [0, 0.2, 0],
+              "rotation" : [0, 0, 0, 1],
+              "scale" : [1, 1, 1]
+            },
+            {
+              "position" : [0, 0.2, 0],
+              "rotation" : [0, 0, 0, 1],
+              "scale" : [1, 1, 1]
+            },
+            {
+              "position" : [0, 0.08, 0],
+              "rotation" : [0, 0, 0, 1],
+              "scale" : [1, 1, 1]
+            },
+            {
+              "position" : [0.21000001, 0.16, 0],
+              "rotation" : [0, 0, 0, 1],
+              "scale" : [1, 1, 1]
+            },
+            {
+              "position" : [0.03416, -0.28, 0],
+              "rotation" : [0, 0, 0, 1],
+              "scale" : [1, 1, 1]
+            },
+            {
+              "position" : [0.031719998, -0.26, 0],
+              "rotation" : [0, 0, 0, 1],
+              "scale" : [1, 1, 1]
+            },
+            {
+              "position" : [0.09, -0.05, 0],
+              "rotation" : [0, 0, 0, 1],
+              "scale" : [1, 1, 1]
+            },
+            {
+              "position" : [0, -0.42, 0],
+              "rotation" : [0, 0, 0, 1],
+              "scale" : [1, 1, 1]
+            },
+            {
+              "position" : [0, -0.4, 0],
+              "rotation" : [0, 0, 0, 1],
+              "scale" : [1, 1, 1]
+            },
+            {
+              "position" : [-0.21000001, 0.16, 0],
+              "rotation" : [0, 0, 0, 1],
+              "scale" : [1, 1, 1]
+            },
+            {
+              "position" : [-0.03416, -0.28, 0],
+              "rotation" : [0, 0, 0, 1],
+              "scale" : [1, 1, 1]
+            },
+            {
+              "position" : [-0.031719998, -0.26, 0],
+              "rotation" : [0, 0, 0, 1],
+              "scale" : [1, 1, 1]
+            },
+            {
+              "position" : [-0.09, -0.05, 0],
+              "rotation" : [0, 0, 0, 1],
+              "scale" : [1, 1, 1]
+            },
+            {
+              "position" : [0, -0.42, 0],
+              "rotation" : [0, 0, 0, 1],
+              "scale" : [1, 1, 1]
+            },
+            {
+              "position" : [0, -0.4, 0],
+              "rotation" : [0, 0, 0, 1],
+              "scale" : [1, 1, 1]
+            }
+          ],
+          "speed" : 1,
+          "stateMachine" : {
+            "initialState" : "idle",
+            "states" : [
+              {
+                "loops" : true,
+                "motion" : {
+                  "clip" : {
+                    "_0" : "asset:0c6aa075295d649f8f01349559f6a948#animation/idle"
+                  }
+                },
+                "name" : "idle",
+                "speed" : 1
+              },
+              {
+                "loops" : true,
+                "motion" : {
+                  "clip" : {
+                    "_0" : "asset:0c6aa075295d649f8f01349559f6a948#animation/walk"
+                  }
+                },
+                "name" : "walk",
+                "speed" : 1
+              },
+              {
+                "loops" : true,
+                "motion" : {
+                  "clip" : {
+                    "_0" : "asset:0c6aa075295d649f8f01349559f6a948#animation/run"
+                  }
+                },
+                "name" : "run",
+                "speed" : 1
+              },
+              {
+                "loops" : false,
+                "motion" : {
+                  "clip" : {
+                    "_0" : "asset:0c6aa075295d649f8f01349559f6a948#animation/jump"
+                  }
+                },
+                "name" : "jump",
+                "speed" : 1
+              },
+              {
+                "loops" : false,
+                "motion" : {
+                  "clip" : {
+                    "_0" : "asset:0c6aa075295d649f8f01349559f6a948#animation/attack"
+                  }
+                },
+                "name" : "attack",
+                "speed" : 1
+              },
+              {
+                "loops" : false,
+                "motion" : {
+                  "clip" : {
+                    "_0" : "asset:0c6aa075295d649f8f01349559f6a948#animation/die"
+                  }
+                },
+                "name" : "die",
+                "speed" : 1
+              },
+              {
+                "loops" : true,
+                "motion" : {
+                  "blend1D" : {
+                    "entries" : [
+                      {
+                        "clip" : "asset:0c6aa075295d649f8f01349559f6a948#animation/idle",
+                        "position" : 0
+                      },
+                      {
+                        "clip" : "asset:0c6aa075295d649f8f01349559f6a948#animation/walk",
+                        "position" : 1.4
+                      },
+                      {
+                        "clip" : "asset:0c6aa075295d649f8f01349559f6a948#animation/run",
+                        "position" : 3.6
+                      }
+                    ],
+                    "parameter" : "speed"
+                  }
+                },
+                "name" : "locomotion",
+                "speed" : 1
+              }
+            ],
+            "transitions" : [
+              {
+                "canTransitionToSelf" : true,
+                "conditions" : [
+                  {
+                    "parameter" : "jump",
+                    "test" : {
+                      "triggered" : {
+
+                      }
+                    }
+                  }
+                ],
+                "duration" : 0.12,
+                "to" : "jump"
+              },
+              {
+                "canTransitionToSelf" : true,
+                "conditions" : [
+                  {
+                    "parameter" : "attack",
+                    "test" : {
+                      "triggered" : {
+
+                      }
+                    }
+                  }
+                ],
+                "duration" : 0.12,
+                "to" : "attack"
+              },
+              {
+                "canTransitionToSelf" : true,
+                "conditions" : [
+                  {
+                    "parameter" : "die",
+                    "test" : {
+                      "triggered" : {
+
+                      }
+                    }
+                  }
+                ],
+                "duration" : 0.12,
+                "to" : "die"
+              },
+              {
+                "canTransitionToSelf" : false,
+                "conditions" : [],
+                "duration" : 0.2,
+                "exitTime" : 1,
+                "from" : "jump",
+                "to" : "locomotion"
+              },
+              {
+                "canTransitionToSelf" : false,
+                "conditions" : [],
+                "duration" : 0.2,
+                "exitTime" : 1,
+                "from" : "attack",
+                "to" : "locomotion"
+              }
+            ]
+          },
+          "targets" : [
+            { "$entity" : 28 },
+            { "$entity" : 29 },
+            { "$entity" : 30 },
+            { "$entity" : 31 },
+            { "$entity" : 32 },
+            { "$entity" : 35 },
+            { "$entity" : 36 },
+            { "$entity" : 37 },
+            { "$entity" : 52 },
+            { "$entity" : 53 },
+            { "$entity" : 54 },
+            { "$entity" : 43 },
+            { "$entity" : 44 },
+            { "$entity" : 45 },
+            { "$entity" : 55 },
+            { "$entity" : 56 },
+            { "$entity" : 57 }
+          ]
+        },
+        "Face" : {
+          "autoBlink" : true,
+          "blendTime" : 0.3,
+          "expression" : "neutral",
+          "expressions" : {
+
+          },
+          "intensity" : 1,
+          "lipSync" : true,
+          "lipSyncStrength" : 1,
+          "shapeMap" : {
+
+          },
+          "speaker" : "Hero",
+          "viseme" : ""
+        },
+        "Health" : {
+          "current" : 150,
+          "dead" : false,
+          "hitReactions" : true,
+          "invulnerableRemaining" : 0,
+          "invulnerableTime" : 0,
+          "max" : 150,
+          "ragdollOnDeath" : true,
+          "removeAfter" : 0,
+          "resistances" : {
+
+          },
+          "team" : "players"
+        },
+        "Name" : {
+          "value" : "Hero"
+        },
+        "PrefabInstance" : {
+          "entities" : {
+            "1b628e1ad3ac2121fdaec39fb017908c" : {
+              "$ref" : "6078cd54920d632ea341722849fdb4e4"
+            },
+            "1cf52a50451e5027e460aed676e0189a" : {
+              "$ref" : "7775b094f6c74d8a96017226bafb5844"
+            },
+            "1f4bf32fe8016c800ef900013934a991" : {
+              "$ref" : "a7a677749eadf2e354ebd526ee8a7087"
+            },
+            "2f747492eb02fdbe56ffaae537eced3d" : {
+              "$ref" : "862e1472ae60d7cf6338bc5267992736"
+            },
+            "34736d11386cf21fc898793125bbd840" : {
+              "$ref" : "10d2cc39df048f34d70dd56a0aa4ec1a"
+            },
+            "34dbfcd860d2c1d9e92a056a3c3e4b74" : {
+              "$ref" : "a3aa35cd1e906119271493027034c060"
+            },
+            "34f44e1de887d7581d5af9d009cdf6b3" : {
+              "$ref" : "9ac9ccccdefe6b996f09b18b3bcb02fb"
+            },
+            "3ccaecd7654be728c2b40507158e6f2d" : {
+              "$ref" : "966d7a7cda7a2238e02a890773c72226"
+            },
+            "3f88f0ec310851df446b408056a4896c" : {
+              "$ref" : "d769d3ae6a45d9f113dc4fdf83a08ac7"
+            },
+            "42fc78c303a12db6f4462f8774a60f8b" : {
+              "$ref" : "34cdc352048b3b7e7d649d7f2a6cf657"
+            },
+            "4358f430c7305e5768492ea70d95d5a6" : {
+              "$ref" : "f0d21c9d00f5214a935966f5fcfaa1b3"
+            },
+            "4358fa30c7306889684948a70d9601d4" : {
+              "$ref" : "3240396d1224b8ae00e9485816459bbb"
+            },
+            "588e314469654b24a9d5e248ebe0f383" : {
+              "$ref" : "b628eeabd8795896650ddc2757bc8cf7"
+            },
+            "592f755952b100582f3496f031af8aef" : {
+              "$ref" : "09cbe08ee7a94c5ea038a464e1b93a00"
+            },
+            "5af91d4aa31757fbbe40751da8e3cfbe" : {
+              "$ref" : "6710f5798d3bc2aada94e8c3f3d4c57b"
+            },
+            "63b79da00ac53b9121227e28b26aae00" : {
+              "$ref" : "bddff024a5aa718e050b42b875a0dc3a"
+            },
+            "63b7a7a00ac54c8f21229c28b26ae0fa" : {
+              "$ref" : "06336992d92cebbb6cff87429e378152"
+            },
+            "65cdbe872a2605fb5451c3d912242bd4" : {
+              "$ref" : "7c5fe0f36df86eba37349f7e59c432eb"
+            },
+            "7327a5cce6e7c7a633241cfa7613efeb" : {
+              "$ref" : "f89db4d849a3df3c4745acbafa724fa7"
+            },
+            "794f480f17ae0909e0fd0c729a6e9c70" : {
+              "$ref" : "654064a76a5aa27c743bd48b222f0782"
+            },
+            "7d329f22ba4f515cca61fde274e1df31" : {
+              "$ref" : "c3a432a185066bdbd025ed4db0bea537"
+            },
+            "871489f7cac6b424ce76e4d757a64df5" : {
+              "$ref" : "84a8d9391b420f1545d3384ad964c211"
+            },
+            "8bc9e745c4a9bfe76647a1048c73d562" : {
+              "$ref" : "30ffc63ba15a6a0223fc893330b9ad95"
+            },
+            "8eb52646cf8c9df76c845b156f186c84" : {
+              "$ref" : "358ef919450cedd5990d15e501265cc9"
+            },
+            "953a2ce307632cc696e12350be480f41" : {
+              "$ref" : "27746eb81f6b2ec66774cca8bdae3525"
+            },
+            "99fc2d39c3934db86f3283fe494e1eb5" : {
+              "$ref" : "68bdcb1fee71acf92d94106a336d22b0"
+            },
+            "9b0613279f22a5c9b2046163ac94109a" : {
+              "$ref" : "43694331f9b601c357a4ee7268beb33d"
+            },
+            "aa0dd1046cf48f0487a7447ed09f9e79" : {
+              "$ref" : "967664f2d66331a0b7047b5adee78fc8"
+            },
+            "ab60901c991fde6545a80fbc7264667a" : {
+              "$ref" : "423a3816dd3d1cb0ae4dd33d34f55a43"
+            },
+            "ad46abc2116f59c0b0c317d6ebe5f70b" : {
+              "$ref" : "c7c7d035e110703bc42175dbcb5a77ba"
+            },
+            "b38f5bc92e5a248cfd86ae0c0175620d" : {
+              "$ref" : "8ac63660f3b5adac1b9a445bc00af96d"
+            },
+            "baa2f3241b8bb4ea273763e62ecbec91" : {
+              "$ref" : "1c64ca77932a564365d8f124600758e2"
+            },
+            "e612407becca7b520f1fb0c408563daf" : {
+              "$ref" : "f9c66ee042ebe59c8400ef7a79c597d5"
+            },
+            "e754864b184cec0dd79a13bb45fc3016" : {
+              "$ref" : "3e0c90028d2a2538921b34262e8c9a99"
+            },
+            "ea97fa1bf558966f784e07458ebc657c" : {
+              "$ref" : "0d453d5770f3ae111f62a26c7b587533"
+            },
+            "ed8147f7f6fb0b2d1fd63adb2557171e" : {
+              "$ref" : "abb873e1ef0d050c46ae28c1a2790666"
+            },
+            "f1e13749444290f4ba1f1d81e0660d29" : {
+              "$ref" : "9eac0c440f0ffb3ba1cfec7306c8cbb5"
+            },
+            "fc7c30fe22a30d208c385fb0d771cb1d" : {
+              "$ref" : "dbc799c29d116b4b90aee903b8616ce5"
+            },
+            "ff202139fc10c0178f9937fe5b04a34a" : {
+              "$ref" : "65ce6a2f262f0661bbb57eb7754691b4"
+            }
+          },
+          "overrides" : [],
+          "prefab" : "asset:0c6aa075295d649f8f01349559f6a948"
+        },
+        "Ragdoll" : {
+          "blend" : 0,
+          "blendTime" : 0.5,
+          "bones" : [
+            {
+              "bone" : "hips",
+              "end" : "spine",
+              "joint" : "ball",
+              "length" : 0,
+              "maxAngle" : 0,
+              "minAngle" : 0,
+              "radius" : 0.1,
+              "swing" : 0
+            },
+            {
+              "bone" : "spine",
+              "end" : "neck",
+              "joint" : "ball",
+              "length" : 0,
+              "maxAngle" : 25,
+              "minAngle" : -25,
+              "radius" : 0.1,
+              "swing" : 30
+            },
+            {
+              "bone" : "head",
+              "joint" : "ball",
+              "length" : 0.2125,
+              "maxAngle" : 50,
+              "minAngle" : -50,
+              "radius" : 0.099,
+              "swing" : 40
+            },
+            {
+              "bone" : "upperArm.L",
+              "end" : "lowerArm.L",
+              "joint" : "ball",
+              "length" : 0,
+              "maxAngle" : 45,
+              "minAngle" : -45,
+              "radius" : 0.055,
+              "swing" : 80
+            },
+            {
+              "axis" : [1, 0, 0],
+              "bone" : "lowerArm.L",
+              "end" : "hand.L",
+              "joint" : "hinge",
+              "length" : 0,
+              "maxAngle" : 5,
+              "minAngle" : -140,
+              "radius" : 0.045,
+              "swing" : 40
+            },
+            {
+              "bone" : "upperLeg.L",
+              "end" : "lowerLeg.L",
+              "joint" : "ball",
+              "length" : 0,
+              "maxAngle" : 25,
+              "minAngle" : -25,
+              "radius" : 0.075,
+              "swing" : 60
+            },
+            {
+              "axis" : [1, 0, 0],
+              "bone" : "lowerLeg.L",
+              "end" : "foot.L",
+              "joint" : "hinge",
+              "length" : 0,
+              "maxAngle" : 140,
+              "minAngle" : -5,
+              "radius" : 0.058,
+              "swing" : 40
+            },
+            {
+              "bone" : "upperArm.R",
+              "end" : "lowerArm.R",
+              "joint" : "ball",
+              "length" : 0,
+              "maxAngle" : 45,
+              "minAngle" : -45,
+              "radius" : 0.055,
+              "swing" : 80
+            },
+            {
+              "axis" : [1, 0, 0],
+              "bone" : "lowerArm.R",
+              "end" : "hand.R",
+              "joint" : "hinge",
+              "length" : 0,
+              "maxAngle" : 5,
+              "minAngle" : -140,
+              "radius" : 0.045,
+              "swing" : 40
+            },
+            {
+              "bone" : "upperLeg.R",
+              "end" : "lowerLeg.R",
+              "joint" : "ball",
+              "length" : 0,
+              "maxAngle" : 25,
+              "minAngle" : -25,
+              "radius" : 0.075,
+              "swing" : 60
+            },
+            {
+              "axis" : [1, 0, 0],
+              "bone" : "lowerLeg.R",
+              "end" : "foot.R",
+              "joint" : "hinge",
+              "length" : 0,
+              "maxAngle" : 140,
+              "minAngle" : -5,
+              "radius" : 0.058,
+              "swing" : 40
+            }
+          ],
+          "friction" : 0.7,
+          "hitTime" : 0,
+          "impulses" : [],
+          "layer" : 1,
+          "mask" : 4294967295,
+          "mass" : 70,
+          "mode" : "animated",
+          "moveRootOnGetUp" : true,
+          "strength" : 14,
+          "weight" : 0.6
+        },
+        "Transform" : {
+          "position" : [0, 0, 0],
+          "rotation" : [0, 0.17410813, 0, 0.98472655],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 27,
+      "uid" : "a3aa35cd1e906119271493027034c060"
+    },
+    {
+      "components" : {
+        "Hurtbox" : {
+          "enabled" : true,
+          "multiplier" : 1,
+          "region" : "torso",
+          "shape" : {
+            "from" : [0, 0, 0],
+            "kind" : "capsule",
+            "radius" : 0.115,
+            "size" : [0.1, 0.1, 0.1],
+            "to" : [0, 0.099999964, 0]
+          }
+        },
+        "Name" : {
+          "value" : "hips"
+        },
+        "Transform" : {
+          "position" : [0, 0.94, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 28,
+      "parent" : 27,
+      "uid" : "b628eeabd8795896650ddc2757bc8cf7"
+    },
+    {
+      "components" : {
+        "Hurtbox" : {
+          "enabled" : true,
+          "multiplier" : 1,
+          "region" : "torso",
+          "shape" : {
+            "from" : [0, 0, 0],
+            "kind" : "capsule",
+            "radius" : 0.115,
+            "size" : [0.1, 0.1, 0.1],
+            "to" : [0, 0.4000001, 0]
+          }
+        },
+        "Name" : {
+          "value" : "spine"
+        },
+        "Transform" : {
+          "position" : [0, 0.1, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 29,
+      "parent" : 28,
+      "uid" : "9ac9ccccdefe6b996f09b18b3bcb02fb"
+    },
+    {
+      "components" : {
+        "Name" : {
+          "value" : "chest"
+        },
+        "Transform" : {
+          "position" : [0, 0.2, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 30,
+      "parent" : 29,
+      "uid" : "27746eb81f6b2ec66774cca8bdae3525"
+    },
+    {
+      "components" : {
+        "Name" : {
+          "value" : "neck"
+        },
+        "Transform" : {
+          "position" : [0, 0.2, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 31,
+      "parent" : 30,
+      "uid" : "9eac0c440f0ffb3ba1cfec7306c8cbb5"
+    },
+    {
+      "components" : {
+        "Hurtbox" : {
+          "enabled" : true,
+          "multiplier" : 2,
+          "region" : "head",
+          "shape" : {
+            "from" : [0, 0, 0],
+            "kind" : "capsule",
+            "radius" : 0.11385,
+            "size" : [0.1, 0.1, 0.1],
+            "to" : [0, 0.2125, 0]
+          }
+        },
+        "Name" : {
+          "value" : "head"
+        },
+        "Transform" : {
+          "position" : [0, 0.08, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 32,
+      "parent" : 31,
+      "uid" : "0d453d5770f3ae111f62a26c7b587533"
+    },
+    {
+      "components" : {
+        "Name" : {
+          "value" : "Hair"
+        },
+        "Transform" : {
+          "position" : [0, 0, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 33,
+      "parent" : 32,
+      "uid" : "8ac63660f3b5adac1b9a445bc00af96d"
+    },
+    {
+      "components" : {
+        "GroomRenderer" : {
+          "castsShadows" : true,
+          "groom" : "asset:24e9ce6d0ceb0ab8cc57906a2007716e#material/fur",
+          "isVisible" : true,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:0c6aa075295d649f8f01349559f6a948#material/Hair Cap",
+          "mesh" : "asset:0c6aa075295d649f8f01349559f6a948#mesh/Hair Cap",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Cap"
+        },
+        "Transform" : {
+          "position" : [0, 0.203, -0.022],
+          "rotation" : [-0.06975648, 0, 0, 0.9975641],
+          "scale" : [1, 0.99999994, 0.99999994]
+        }
+      },
+      "id" : 34,
+      "parent" : 33,
+      "uid" : "84a8d9391b420f1545d3384ad964c211"
+    },
+    {
+      "components" : {
+        "Hurtbox" : {
+          "enabled" : true,
+          "multiplier" : 0.75,
+          "region" : "arm",
+          "shape" : {
+            "from" : [0, 0, 0],
+            "kind" : "capsule",
+            "radius" : 0.06325,
+            "size" : [0.1, 0.1, 0.1],
+            "to" : [0.034160003, -0.27999997, 0]
+          }
+        },
+        "Name" : {
+          "value" : "upperArm.L"
+        },
+        "Transform" : {
+          "position" : [0.21000001, 0.16, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 35,
+      "parent" : 30,
+      "uid" : "06336992d92cebbb6cff87429e378152"
+    },
+    {
+      "components" : {
+        "Hurtbox" : {
+          "enabled" : true,
+          "multiplier" : 0.75,
+          "region" : "arm",
+          "shape" : {
+            "from" : [0, 0, 0],
+            "kind" : "capsule",
+            "radius" : 0.05175,
+            "size" : [0.1, 0.1, 0.1],
+            "to" : [0.031719998, -0.26, 0]
+          }
+        },
+        "Name" : {
+          "value" : "lowerArm.L"
+        },
+        "Transform" : {
+          "position" : [0.03416, -0.28, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 36,
+      "parent" : 35,
+      "uid" : "358ef919450cedd5990d15e501265cc9"
+    },
+    {
+      "components" : {
+        "Name" : {
+          "value" : "hand.L"
+        },
+        "Transform" : {
+          "position" : [0.031719998, -0.26, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 37,
+      "parent" : 36,
+      "uid" : "6710f5798d3bc2aada94e8c3f3d4c57b"
+    },
+    {
+      "components" : {
+        "Name" : {
+          "value" : "Blaster"
+        },
+        "Transform" : {
+          "position" : [0, -0.06, 0.03],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 38,
+      "parent" : 37,
+      "uid" : "654064a76a5aa27c743bd48b222f0782"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:0c6aa075295d649f8f01349559f6a948#material/Blaster Body",
+          "mesh" : "asset:0c6aa075295d649f8f01349559f6a948#mesh/Blaster Body",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Body"
+        },
+        "Transform" : {
+          "position" : [0, 0.03, 0.06],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 39,
+      "parent" : 38,
+      "uid" : "abb873e1ef0d050c46ae28c1a2790666"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:0c6aa075295d649f8f01349559f6a948#material/Blaster Barrel",
+          "mesh" : "asset:0c6aa075295d649f8f01349559f6a948#mesh/Blaster Barrel",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Barrel"
+        },
+        "Transform" : {
+          "position" : [0, 0.045, 0.24],
+          "rotation" : [0.7071067, 0, 0, 0.7071068],
+          "scale" : [1, 0.99999994, 0.99999994]
+        }
+      },
+      "id" : 40,
+      "parent" : 38,
+      "uid" : "862e1472ae60d7cf6338bc5267992736"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:0c6aa075295d649f8f01349559f6a948#material/Blaster Grip",
+          "mesh" : "asset:0c6aa075295d649f8f01349559f6a948#mesh/Blaster Grip",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Grip"
+        },
+        "Transform" : {
+          "position" : [0, -0.04, 0],
+          "rotation" : [-0.104528464, 0, 0, 0.9945219],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 41,
+      "parent" : 38,
+      "uid" : "10d2cc39df048f34d70dd56a0aa4ec1a"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:0c6aa075295d649f8f01349559f6a948#material/Blaster Cell",
+          "mesh" : "asset:0c6aa075295d649f8f01349559f6a948#mesh/Blaster Cell",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Cell"
+        },
+        "Transform" : {
+          "position" : [0, 0.085, 0.04],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 42,
+      "parent" : 38,
+      "uid" : "c7c7d035e110703bc42175dbcb5a77ba"
+    },
+    {
+      "components" : {
+        "Hurtbox" : {
+          "enabled" : true,
+          "multiplier" : 0.75,
+          "region" : "arm",
+          "shape" : {
+            "from" : [0, 0, 0],
+            "kind" : "capsule",
+            "radius" : 0.06325,
+            "size" : [0.1, 0.1, 0.1],
+            "to" : [-0.034160003, -0.27999997, 0]
+          }
+        },
+        "Name" : {
+          "value" : "upperArm.R"
+        },
+        "Transform" : {
+          "position" : [-0.21000001, 0.16, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 43,
+      "parent" : 30,
+      "uid" : "bddff024a5aa718e050b42b875a0dc3a"
+    },
+    {
+      "components" : {
+        "Hurtbox" : {
+          "enabled" : true,
+          "multiplier" : 0.75,
+          "region" : "arm",
+          "shape" : {
+            "from" : [0, 0, 0],
+            "kind" : "capsule",
+            "radius" : 0.05175,
+            "size" : [0.1, 0.1, 0.1],
+            "to" : [-0.031719998, -0.26, 0]
+          }
+        },
+        "Name" : {
+          "value" : "lowerArm.R"
+        },
+        "Transform" : {
+          "position" : [-0.03416, -0.28, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 44,
+      "parent" : 43,
+      "uid" : "7c5fe0f36df86eba37349f7e59c432eb"
+    },
+    {
+      "components" : {
+        "Name" : {
+          "value" : "hand.R"
+        },
+        "Transform" : {
+          "position" : [-0.031719998, -0.26, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 45,
+      "parent" : 44,
+      "uid" : "6078cd54920d632ea341722849fdb4e4"
+    },
+    {
+      "components" : {
+        "Name" : {
+          "value" : "Sword"
+        },
+        "Transform" : {
+          "position" : [0, -0.07, 0.02],
+          "rotation" : [0.70710677, 0, 0, 0.70710677],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 46,
+      "parent" : 45,
+      "uid" : "7775b094f6c74d8a96017226bafb5844"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:0c6aa075295d649f8f01349559f6a948#material/Sword Grip",
+          "mesh" : "asset:0c6aa075295d649f8f01349559f6a948#mesh/Sword Grip",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Grip"
+        },
+        "Transform" : {
+          "position" : [0, 0, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 47,
+      "parent" : 46,
+      "uid" : "d769d3ae6a45d9f113dc4fdf83a08ac7"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:0c6aa075295d649f8f01349559f6a948#material/Sword Pommel",
+          "mesh" : "asset:0c6aa075295d649f8f01349559f6a948#mesh/Sword Pommel",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Pommel"
+        },
+        "Transform" : {
+          "position" : [0, -0.09, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 48,
+      "parent" : 46,
+      "uid" : "1c64ca77932a564365d8f124600758e2"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:0c6aa075295d649f8f01349559f6a948#material/Sword Guard",
+          "mesh" : "asset:0c6aa075295d649f8f01349559f6a948#mesh/Sword Guard",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Guard"
+        },
+        "Transform" : {
+          "position" : [0, 0.095, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 49,
+      "parent" : 46,
+      "uid" : "966d7a7cda7a2238e02a890773c72226"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:0c6aa075295d649f8f01349559f6a948#material/Sword Blade",
+          "mesh" : "asset:0c6aa075295d649f8f01349559f6a948#mesh/Sword Blade",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Blade"
+        },
+        "Transform" : {
+          "position" : [0, 0.5, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 50,
+      "parent" : 46,
+      "uid" : "a7a677749eadf2e354ebd526ee8a7087"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:0c6aa075295d649f8f01349559f6a948#material/Sword Tip",
+          "mesh" : "asset:0c6aa075295d649f8f01349559f6a948#mesh/Sword Tip",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Tip"
+        },
+        "Transform" : {
+          "position" : [0, 0.935, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 51,
+      "parent" : 46,
+      "uid" : "f9c66ee042ebe59c8400ef7a79c597d5"
+    },
+    {
+      "components" : {
+        "Hurtbox" : {
+          "enabled" : true,
+          "multiplier" : 0.75,
+          "region" : "leg",
+          "shape" : {
+            "from" : [0, 0, 0],
+            "kind" : "capsule",
+            "radius" : 0.08625,
+            "size" : [0.1, 0.1, 0.1],
+            "to" : [0, -0.42, 0]
+          }
+        },
+        "Name" : {
+          "value" : "upperLeg.L"
+        },
+        "Transform" : {
+          "position" : [0.09, -0.05, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 52,
+      "parent" : 28,
+      "uid" : "f0d21c9d00f5214a935966f5fcfaa1b3"
+    },
+    {
+      "components" : {
+        "Hurtbox" : {
+          "enabled" : true,
+          "multiplier" : 0.75,
+          "region" : "leg",
+          "shape" : {
+            "from" : [0, 0, 0],
+            "kind" : "capsule",
+            "radius" : 0.0667,
+            "size" : [0.1, 0.1, 0.1],
+            "to" : [0, -0.4, 0]
+          }
+        },
+        "Name" : {
+          "value" : "lowerLeg.L"
+        },
+        "Transform" : {
+          "position" : [0, -0.42, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 53,
+      "parent" : 52,
+      "uid" : "3e0c90028d2a2538921b34262e8c9a99"
+    },
+    {
+      "components" : {
+        "Name" : {
+          "value" : "foot.L"
+        },
+        "Transform" : {
+          "position" : [0, -0.4, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 54,
+      "parent" : 53,
+      "uid" : "c3a432a185066bdbd025ed4db0bea537"
+    },
+    {
+      "components" : {
+        "Hurtbox" : {
+          "enabled" : true,
+          "multiplier" : 0.75,
+          "region" : "leg",
+          "shape" : {
+            "from" : [0, 0, 0],
+            "kind" : "capsule",
+            "radius" : 0.08625,
+            "size" : [0.1, 0.1, 0.1],
+            "to" : [0, -0.42, 0]
+          }
+        },
+        "Name" : {
+          "value" : "upperLeg.R"
+        },
+        "Transform" : {
+          "position" : [-0.09, -0.05, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 55,
+      "parent" : 28,
+      "uid" : "3240396d1224b8ae00e9485816459bbb"
+    },
+    {
+      "components" : {
+        "Hurtbox" : {
+          "enabled" : true,
+          "multiplier" : 0.75,
+          "region" : "leg",
+          "shape" : {
+            "from" : [0, 0, 0],
+            "kind" : "capsule",
+            "radius" : 0.0667,
+            "size" : [0.1, 0.1, 0.1],
+            "to" : [0, -0.4, 0]
+          }
+        },
+        "Name" : {
+          "value" : "lowerLeg.R"
+        },
+        "Transform" : {
+          "position" : [0, -0.42, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 56,
+      "parent" : 55,
+      "uid" : "423a3816dd3d1cb0ae4dd33d34f55a43"
+    },
+    {
+      "components" : {
+        "Name" : {
+          "value" : "foot.R"
+        },
+        "Transform" : {
+          "position" : [0, -0.4, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 57,
+      "parent" : 56,
+      "uid" : "f89db4d849a3df3c4745acbafa724fa7"
+    },
+    {
+      "components" : {
+        "BlendShapes" : {
+          "weights" : {
+
+          }
+        },
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:0c6aa075295d649f8f01349559f6a948#material/body skin",
+          "mesh" : "asset:0c6aa075295d649f8f01349559f6a948#mesh/body skin",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Body Skin"
+        },
+        "Skin" : {
+          "inverseBindMatrices" : [
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -0.94, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.04, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.24, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.44, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.5200001, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.21000001, -1.4, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.24416001, -1.12, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.27588, -0.86, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.09, -0.89, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.09, -0.47, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.09, -0.06999999, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.21000001, -1.4, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.24416001, -1.12, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.27588, -0.86, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.09, -0.89, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.09, -0.47, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.09, -0.06999999, 0, 1]
+          ],
+          "joints" : [
+            { "$entity" : 28 },
+            { "$entity" : 29 },
+            { "$entity" : 30 },
+            { "$entity" : 31 },
+            { "$entity" : 32 },
+            { "$entity" : 35 },
+            { "$entity" : 36 },
+            { "$entity" : 37 },
+            { "$entity" : 52 },
+            { "$entity" : 53 },
+            { "$entity" : 54 },
+            { "$entity" : 43 },
+            { "$entity" : 44 },
+            { "$entity" : 45 },
+            { "$entity" : 55 },
+            { "$entity" : 56 },
+            { "$entity" : 57 }
+          ]
+        },
+        "Transform" : {
+          "position" : [0, 0, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 58,
+      "parent" : 27,
+      "uid" : "30ffc63ba15a6a0223fc893330b9ad95"
+    },
+    {
+      "components" : {
+        "BlendShapes" : {
+          "weights" : {
+
+          }
+        },
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:0c6aa075295d649f8f01349559f6a948#material/body lips",
+          "mesh" : "asset:0c6aa075295d649f8f01349559f6a948#mesh/body lips",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Body lips"
+        },
+        "Skin" : {
+          "inverseBindMatrices" : [
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -0.94, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.04, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.24, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.44, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.5200001, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.21000001, -1.4, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.24416001, -1.12, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.27588, -0.86, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.09, -0.89, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.09, -0.47, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.09, -0.06999999, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.21000001, -1.4, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.24416001, -1.12, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.27588, -0.86, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.09, -0.89, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.09, -0.47, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.09, -0.06999999, 0, 1]
+          ],
+          "joints" : [
+            { "$entity" : 28 },
+            { "$entity" : 29 },
+            { "$entity" : 30 },
+            { "$entity" : 31 },
+            { "$entity" : 32 },
+            { "$entity" : 35 },
+            { "$entity" : 36 },
+            { "$entity" : 37 },
+            { "$entity" : 52 },
+            { "$entity" : 53 },
+            { "$entity" : 54 },
+            { "$entity" : 43 },
+            { "$entity" : 44 },
+            { "$entity" : 45 },
+            { "$entity" : 55 },
+            { "$entity" : 56 },
+            { "$entity" : 57 }
+          ]
+        },
+        "Transform" : {
+          "position" : [0, 0, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 59,
+      "parent" : 27,
+      "uid" : "68bdcb1fee71acf92d94106a336d22b0"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:0c6aa075295d649f8f01349559f6a948#material/body body",
+          "mesh" : "asset:0c6aa075295d649f8f01349559f6a948#mesh/body body",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Body Body"
+        },
+        "Skin" : {
+          "inverseBindMatrices" : [
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -0.94, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.04, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.24, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.44, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.5200001, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.21000001, -1.4, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.24416001, -1.12, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.27588, -0.86, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.09, -0.89, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.09, -0.47, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.09, -0.06999999, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.21000001, -1.4, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.24416001, -1.12, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.27588, -0.86, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.09, -0.89, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.09, -0.47, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.09, -0.06999999, 0, 1]
+          ],
+          "joints" : [
+            { "$entity" : 28 },
+            { "$entity" : 29 },
+            { "$entity" : 30 },
+            { "$entity" : 31 },
+            { "$entity" : 32 },
+            { "$entity" : 35 },
+            { "$entity" : 36 },
+            { "$entity" : 37 },
+            { "$entity" : 52 },
+            { "$entity" : 53 },
+            { "$entity" : 54 },
+            { "$entity" : 43 },
+            { "$entity" : 44 },
+            { "$entity" : 45 },
+            { "$entity" : 55 },
+            { "$entity" : 56 },
+            { "$entity" : 57 }
+          ]
+        },
+        "Transform" : {
+          "position" : [0, 0, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 60,
+      "parent" : 27,
+      "uid" : "34cdc352048b3b7e7d649d7f2a6cf657"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:0c6aa075295d649f8f01349559f6a948#material/body legs",
+          "mesh" : "asset:0c6aa075295d649f8f01349559f6a948#mesh/body legs",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Body Legs"
+        },
+        "Skin" : {
+          "inverseBindMatrices" : [
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -0.94, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.04, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.24, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.44, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.5200001, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.21000001, -1.4, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.24416001, -1.12, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.27588, -0.86, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.09, -0.89, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.09, -0.47, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.09, -0.06999999, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.21000001, -1.4, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.24416001, -1.12, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.27588, -0.86, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.09, -0.89, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.09, -0.47, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.09, -0.06999999, 0, 1]
+          ],
+          "joints" : [
+            { "$entity" : 28 },
+            { "$entity" : 29 },
+            { "$entity" : 30 },
+            { "$entity" : 31 },
+            { "$entity" : 32 },
+            { "$entity" : 35 },
+            { "$entity" : 36 },
+            { "$entity" : 37 },
+            { "$entity" : 52 },
+            { "$entity" : 53 },
+            { "$entity" : 54 },
+            { "$entity" : 43 },
+            { "$entity" : 44 },
+            { "$entity" : 45 },
+            { "$entity" : 55 },
+            { "$entity" : 56 },
+            { "$entity" : 57 }
+          ]
+        },
+        "Transform" : {
+          "position" : [0, 0, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 61,
+      "parent" : 27,
+      "uid" : "65ce6a2f262f0661bbb57eb7754691b4"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:0c6aa075295d649f8f01349559f6a948#material/body accent",
+          "mesh" : "asset:0c6aa075295d649f8f01349559f6a948#mesh/body accent",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Body Accent"
+        },
+        "Skin" : {
+          "inverseBindMatrices" : [
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -0.94, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.04, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.24, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.44, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.5200001, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.21000001, -1.4, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.24416001, -1.12, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.27588, -0.86, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.09, -0.89, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.09, -0.47, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.09, -0.06999999, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.21000001, -1.4, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.24416001, -1.12, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.27588, -0.86, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.09, -0.89, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.09, -0.47, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.09, -0.06999999, 0, 1]
+          ],
+          "joints" : [
+            { "$entity" : 28 },
+            { "$entity" : 29 },
+            { "$entity" : 30 },
+            { "$entity" : 31 },
+            { "$entity" : 32 },
+            { "$entity" : 35 },
+            { "$entity" : 36 },
+            { "$entity" : 37 },
+            { "$entity" : 52 },
+            { "$entity" : 53 },
+            { "$entity" : 54 },
+            { "$entity" : 43 },
+            { "$entity" : 44 },
+            { "$entity" : 45 },
+            { "$entity" : 55 },
+            { "$entity" : 56 },
+            { "$entity" : 57 }
+          ]
+        },
+        "Transform" : {
+          "position" : [0, 0, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 62,
+      "parent" : 27,
+      "uid" : "967664f2d66331a0b7047b5adee78fc8"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:0c6aa075295d649f8f01349559f6a948#material/body shoe.sole",
+          "mesh" : "asset:0c6aa075295d649f8f01349559f6a948#mesh/body shoe.sole",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Body shoe.sole"
+        },
+        "Skin" : {
+          "inverseBindMatrices" : [
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -0.94, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.04, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.24, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.44, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.5200001, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.21000001, -1.4, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.24416001, -1.12, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.27588, -0.86, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.09, -0.89, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.09, -0.47, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.09, -0.06999999, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.21000001, -1.4, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.24416001, -1.12, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.27588, -0.86, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.09, -0.89, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.09, -0.47, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.09, -0.06999999, 0, 1]
+          ],
+          "joints" : [
+            { "$entity" : 28 },
+            { "$entity" : 29 },
+            { "$entity" : 30 },
+            { "$entity" : 31 },
+            { "$entity" : 32 },
+            { "$entity" : 35 },
+            { "$entity" : 36 },
+            { "$entity" : 37 },
+            { "$entity" : 52 },
+            { "$entity" : 53 },
+            { "$entity" : 54 },
+            { "$entity" : 43 },
+            { "$entity" : 44 },
+            { "$entity" : 45 },
+            { "$entity" : 55 },
+            { "$entity" : 56 },
+            { "$entity" : 57 }
+          ]
+        },
+        "Transform" : {
+          "position" : [0, 0, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 63,
+      "parent" : 27,
+      "uid" : "09cbe08ee7a94c5ea038a464e1b93a00"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:0c6aa075295d649f8f01349559f6a948#material/body eyes",
+          "mesh" : "asset:0c6aa075295d649f8f01349559f6a948#mesh/body eyes",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Body Eyes"
+        },
+        "Skin" : {
+          "inverseBindMatrices" : [
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -0.94, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.04, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.24, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.44, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.5200001, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.21000001, -1.4, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.24416001, -1.12, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.27588, -0.86, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.09, -0.89, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.09, -0.47, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.09, -0.06999999, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.21000001, -1.4, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.24416001, -1.12, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.27588, -0.86, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.09, -0.89, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.09, -0.47, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.09, -0.06999999, 0, 1]
+          ],
+          "joints" : [
+            { "$entity" : 28 },
+            { "$entity" : 29 },
+            { "$entity" : 30 },
+            { "$entity" : 31 },
+            { "$entity" : 32 },
+            { "$entity" : 35 },
+            { "$entity" : 36 },
+            { "$entity" : 37 },
+            { "$entity" : 52 },
+            { "$entity" : 53 },
+            { "$entity" : 54 },
+            { "$entity" : 43 },
+            { "$entity" : 44 },
+            { "$entity" : 45 },
+            { "$entity" : 55 },
+            { "$entity" : 56 },
+            { "$entity" : 57 }
+          ]
+        },
+        "Transform" : {
+          "position" : [0, 0, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 64,
+      "parent" : 27,
+      "uid" : "dbc799c29d116b4b90aee903b8616ce5"
+    },
+    {
+      "components" : {
+        "Cloth" : {
+          "cloth" : "asset:925372664a9e6660459d5559762c40aa",
+          "colliders" : [
+            {
+              "center" : [0, -0.089999974, 0],
+              "end" : [0, 0.13999993, 0],
+              "entity" : { "$entity" : 28 },
+              "radius" : 0.14375
+            },
+            {
+              "center" : [0, -0.01999998, 0],
+              "end" : [0, 0.26, 0],
+              "entity" : { "$entity" : 29 },
+              "radius" : 0.14375
+            },
+            {
+              "center" : [0, -0.03999996, 0],
+              "end" : [0, 0.22000003, 0],
+              "entity" : { "$entity" : 30 },
+              "radius" : 0.16675001
+            },
+            {
+              "center" : [0, -0.029999971, 0],
+              "end" : [0, 0.120000005, 0],
+              "entity" : { "$entity" : 31 },
+              "radius" : 0.05175
+            },
+            {
+              "center" : [0, 0.03999996, 0],
+              "end" : [0.034160003, -0.27999997, 0],
+              "entity" : { "$entity" : 35 },
+              "radius" : 0.06325
+            },
+            {
+              "center" : [0, 0.050000012, 0],
+              "end" : [0, -0.42, 0],
+              "entity" : { "$entity" : 52 },
+              "radius" : 0.08625
+            },
+            {
+              "center" : [0, 0.030000001, 0],
+              "end" : [0, -0.42000002, 0],
+              "entity" : { "$entity" : 53 },
+              "radius" : 0.0667
+            },
+            {
+              "center" : [0, 0.03999996, 0],
+              "end" : [-0.034160003, -0.27999997, 0],
+              "entity" : { "$entity" : 43 },
+              "radius" : 0.06325
+            },
+            {
+              "center" : [0, 0.050000012, 0],
+              "end" : [0, -0.42, 0],
+              "entity" : { "$entity" : 55 },
+              "radius" : 0.08625
+            },
+            {
+              "center" : [0, 0.030000001, 0],
+              "end" : [0, -0.42000002, 0],
+              "entity" : { "$entity" : 56 },
+              "radius" : 0.0667
+            }
+          ],
+          "collidesWithCharacters" : true,
+          "isSimulating" : true
+        },
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:925372664a9e6660459d5559762c40aa#material/cloth",
+          "mesh" : "asset:0c6aa075295d649f8f01349559f6a948#mesh/cloth cape",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "Cloth Cape"
+        },
+        "Skin" : {
+          "inverseBindMatrices" : [
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -0.94, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.04, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.24, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.44, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, -1.5200001, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.21000001, -1.4, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.24416001, -1.12, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.27588, -0.86, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.09, -0.89, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.09, -0.47, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, -0.09, -0.06999999, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.21000001, -1.4, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.24416001, -1.12, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.27588, -0.86, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.09, -0.89, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.09, -0.47, 0, 1],
+            [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0.09, -0.06999999, 0, 1]
+          ],
+          "joints" : [
+            { "$entity" : 28 },
+            { "$entity" : 29 },
+            { "$entity" : 30 },
+            { "$entity" : 31 },
+            { "$entity" : 32 },
+            { "$entity" : 35 },
+            { "$entity" : 36 },
+            { "$entity" : 37 },
+            { "$entity" : 52 },
+            { "$entity" : 53 },
+            { "$entity" : 54 },
+            { "$entity" : 43 },
+            { "$entity" : 44 },
+            { "$entity" : 45 },
+            { "$entity" : 55 },
+            { "$entity" : 56 },
+            { "$entity" : 57 }
+          ]
+        },
+        "Transform" : {
+          "position" : [0, 0, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 65,
+      "parent" : 27,
+      "uid" : "43694331f9b601c357a4ee7268beb33d"
+    },
+    {
+      "components" : {
+        "Name" : {
+          "value" : "Main Menu"
+        },
+        "Transform" : {
+          "position" : [0, 0, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        },
+        "UILayoutPlayer" : {
+          "focus" : true,
+          "layout" : "UI/Title.ui",
+          "order" : 0,
+          "visible" : true
+        }
+      },
+      "id" : 66,
+      "uid" : "731cbe88482647b40ae96c617985b973"
+    }
+  ],
+  "format" : "Acro.Scene",
+  "version" : 2
+}

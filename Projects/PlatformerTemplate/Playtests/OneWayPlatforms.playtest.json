@@ -1,0 +1,113 @@
+{
+  "format": "Acro.Playtest",
+  "version": 1,
+  "name": "One-way platforms: jump up through a platform from below and land on top of it",
+  "scene": "Scenes/Main.scene",
+  "actions": {
+    "left": [
+      "key.a",
+      "key.left",
+      "pad.dpadLeft"
+    ],
+    "right": [
+      "key.d",
+      "key.right",
+      "pad.dpadRight"
+    ],
+    "jump": [
+      "key.space",
+      "pad.south"
+    ]
+  },
+  "steps": [
+    {
+      "frames": 1
+    },
+    {
+      "action": "right",
+      "down": true
+    },
+    {
+      "frames": 43
+    },
+    {
+      "action": "jump",
+      "duration": 0.45
+    },
+    {
+      "frames": 114
+    },
+    {
+      "action": "jump",
+      "duration": 0.45
+    },
+    {
+      "frames": 81
+    },
+    {
+      "note": "Stop under the first platform."
+    },
+    {
+      "action": "right",
+      "down": false
+    },
+    {
+      "frames": 30
+    },
+    {
+      "assert": {
+        "label": "standing under the platform",
+        "entity": "Player",
+        "field": "position.y",
+        "min": 1.9,
+        "max": 2.1
+      }
+    },
+    {
+      "assert": {
+        "label": "below it, between its ends",
+        "entity": "Player",
+        "field": "position.x",
+        "min": 29.4,
+        "max": 32.6
+      }
+    },
+    {
+      "note": "Jump straight up: through the platform from below, onto its top."
+    },
+    {
+      "action": "jump",
+      "duration": 0.6
+    },
+    {
+      "frames": 80
+    },
+    {
+      "assert": {
+        "label": "standing on the platform's top",
+        "entity": "Player",
+        "field": "position.y",
+        "min": 3.9,
+        "max": 4.1
+      }
+    },
+    {
+      "assert": {
+        "label": "grounded on it",
+        "entity": "Player",
+        "component": "PlatformerPlayer",
+        "field": "isGrounded",
+        "equals": true
+      }
+    },
+    {
+      "assert": {
+        "label": "picked up the coin on the platform",
+        "entity": "Player",
+        "component": "PlatformerPlayer",
+        "field": "coins",
+        "equals": 4
+      }
+    }
+  ]
+}

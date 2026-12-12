@@ -1,0 +1,69 @@
+{
+  "template": "humanoid",
+  "style": "toy",
+  "proportions": {
+    "height": 0.95,
+    "width": 1.25,
+    "head": 1.15
+  },
+  "colors": {
+    "skin": [
+      0.45,
+      0.62,
+      0.32
+    ],
+    "body": [
+      0.55,
+      0.2,
+      0.15
+    ],
+    "legs": [
+      0.3,
+      0.22,
+      0.16
+    ],
+    "accent": [
+      0.2,
+      0.2,
+      0.2
+    ],
+    "eyes": [
+      0.9,
+      0.8,
+      0.1
+    ]
+  },
+  "ragdoll": {},
+  "ik": {
+    "footPlacement": true,
+    "lookAt": true,
+    "lookTarget": "Hero"
+  },
+  "combat": {
+    "health": 60,
+    "team": "enemies",
+    "hitboxes": [
+      {
+        "name": "Punch",
+        "state": "attack",
+        "bone": "hand.R",
+        "start": 0.3,
+        "end": 0.55,
+        "shape": {
+          "kind": "sphere",
+          "radius": 0.35,
+          "from": [
+            0,
+            -0.1,
+            0.15
+          ]
+        },
+        "damage": {
+          "amount": 8,
+          "type": "blunt",
+          "knockback": 2
+        }
+      }
+    ]
+  }
+}

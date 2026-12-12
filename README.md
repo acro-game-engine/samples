@@ -7,6 +7,7 @@ Examples for the [Acro](https://github.com/acro-game-engine/engine) game engine:
 | `Sources/Demo/` | **Demo**: the engine's feature and rendering scenes, one executable (`Demo --list` names them) |
 | `Sources/SampleGame/`, `Projects/SampleGame/` | **SampleGame**: a small game as a game module, and its editor project (scenes, assets, playtests) |
 | `Sources/Orbfall/` | **Orbfall**: a peg-clearing arcade game as a game module |
+| `Projects/ActionTemplate/`, `Projects/PlatformerTemplate/` | **Project templates**: a third-person action game and a 2D platformer, each a complete project with its own game code package and playtests (the editor's New Project templates) |
 | `Spikes/WasmPlayer/` | The browser player with SampleGame linked in (WebAssembly builds only) |
 | `Scripts/` | Scene renders, the quick-save check, the web player and its size check |
 
@@ -54,6 +55,27 @@ swift run -c release GameRunner Orbfall
 ```
 
 On Linux, when the engine comes from GitHub (not `../engine`), SwiftPM drops the engine's unsafe flags, including the one that exports `GameRunner`'s symbols for game modules. Add it yourself: `swift run -c release -Xlinker --export-dynamic GameRunner SampleGame`.
+
+## Project templates
+
+`Projects/ActionTemplate` and `Projects/PlatformerTemplate` are the games the editor's New Project form (and `project.new {template: "action" | "platformer"}`) starts from. Each is a whole project like the ones the editor makes: `Project.json`, `Assets/`, `Playtests/`, and a Swift package of its own (`Package.swift`, `Sources/<Template>/`) with the game code as `Script`s. A new project gets a copy, with the code moved into its own target.
+
+- **Action** (`Scenes/Title.scene`, then `Scenes/Arena.scene`): a Character Builder hero (a sword, a blaster, groomed hair, a cloth cape, foot and look IK, a ragdoll) with a third-person camera rig. WASD or the left stick moves (Shift walks), J / left mouse / pad west swings the sword, K / right mouse / right trigger fires the blaster (a `.weapon`), Q / pad north casts the Shockwave ability, Space jumps, Esc pauses. Three behavior-tree grunts chase and punch; they die into ragdolls. The HUD shows health, enemies left, ammo and the ability's cooldown. The game code is `ActionHero` and `Grunt`.
+- **Platformer** (`Scenes/Main.scene`): pixel sprites, a tile-map level with one-way platforms on 2D physics, coins, spikes, a checkpoint and a goal star. A / D or the arrows run, Space jumps. The jump is tuned in `PlatformerPlayer`: coyote time, jump buffering, variable height and apex gravity.
+
+The content comes from the engine's builder files (`.character`, `.meshbuild`, `.cloth`, `.groom`, `.weapon`, `.ability`, `.behavior`, `.ui`, `.sprite`, `.tilemap`), so edit those in the editor's builder tabs or as JSON. The scenes are written from them by a generator; after changing a builder file, regenerate the scenes, then run the playtests:
+
+```sh
+UPDATE_TEMPLATES=1 swift test --filter Template9BScenes
+swift test --filter Template9B          # imports, script registries and every playtest of both templates
+```
+
+The samples package also builds the two game targets (`ActionTemplate`, `PlatformerTemplate`) for `TemplateTests`. To play one, open its folder in the editor, or run it headless with its playtests:
+
+```sh
+cd ../editor && swift run -c release Editor --project ../samples/Projects/PlatformerTemplate
+swift run -c release GameRunner PlatformerTemplate --package Projects/PlatformerTemplate --playtest Projects/PlatformerTemplate/Playtests
+```
 
 ## Scripts
 

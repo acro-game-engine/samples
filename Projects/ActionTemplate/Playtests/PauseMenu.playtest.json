@@ -1,0 +1,145 @@
+{
+  "format": "Acro.Playtest",
+  "version": 1,
+  "name": "Pause and resume: Esc opens the pause menu, which stops the game; Esc again resumes it",
+  "scene": "Scenes/Arena.scene",
+  "actions": {
+    "forward": [
+      "key.w",
+      "key.up"
+    ],
+    "back": [
+      "key.s",
+      "key.down"
+    ],
+    "left": [
+      "key.a",
+      "key.left"
+    ],
+    "right": [
+      "key.d",
+      "key.right"
+    ],
+    "melee": [
+      "key.j",
+      "pad.west"
+    ],
+    "fire": [
+      "key.k",
+      "mouse.right"
+    ],
+    "ability": [
+      "key.q",
+      "pad.north"
+    ],
+    "jump": [
+      "key.space",
+      "pad.south"
+    ],
+    "pause": [
+      "key.escape"
+    ],
+    "confirm": [
+      "key.enter"
+    ]
+  },
+  "steps": [
+    {
+      "frames": 20
+    },
+    {
+      "assert": {
+        "label": "playing",
+        "entity": "Hero",
+        "component": "ActionHero",
+        "field": "paused",
+        "equals": false
+      }
+    },
+    {
+      "action": "pause",
+      "down": true
+    },
+    {
+      "frames": 4
+    },
+    {
+      "action": "pause",
+      "down": false
+    },
+    {
+      "frames": 10
+    },
+    {
+      "assert": {
+        "label": "Esc opens the pause menu",
+        "entity": "Hero",
+        "component": "ActionHero",
+        "field": "paused",
+        "equals": true
+      }
+    },
+    {
+      "action": "forward",
+      "down": true
+    },
+    {
+      "frames": 30
+    },
+    {
+      "action": "forward",
+      "down": false
+    },
+    {
+      "assert": {
+        "label": "the game is stopped: the hero doesn't move",
+        "entity": "Hero",
+        "field": "position.z",
+        "min": 8.99,
+        "max": 9.01
+      }
+    },
+    {
+      "action": "pause",
+      "down": true
+    },
+    {
+      "frames": 4
+    },
+    {
+      "action": "pause",
+      "down": false
+    },
+    {
+      "frames": 10
+    },
+    {
+      "assert": {
+        "label": "Esc again resumes",
+        "entity": "Hero",
+        "component": "ActionHero",
+        "field": "paused",
+        "equals": false
+      }
+    },
+    {
+      "action": "forward",
+      "down": true
+    },
+    {
+      "frames": 30
+    },
+    {
+      "action": "forward",
+      "down": false
+    },
+    {
+      "assert": {
+        "label": "and the hero walks again",
+        "entity": "Hero",
+        "field": "position.z",
+        "max": 8
+      }
+    }
+  ]
+}

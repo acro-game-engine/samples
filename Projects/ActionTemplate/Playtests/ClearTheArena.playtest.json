@@ -1,0 +1,386 @@
+{
+  "format": "Acro.Playtest",
+  "version": 1,
+  "name": "Clear the arena: shoot the first grunt, shoot and slash the second, walk up and Shockwave and slash the third; each dies into a ragdoll",
+  "scene": "Scenes/Arena.scene",
+  "actions": {
+    "forward": [
+      "key.w",
+      "key.up"
+    ],
+    "back": [
+      "key.s",
+      "key.down"
+    ],
+    "left": [
+      "key.a",
+      "key.left"
+    ],
+    "right": [
+      "key.d",
+      "key.right"
+    ],
+    "melee": [
+      "key.j",
+      "pad.west"
+    ],
+    "fire": [
+      "key.k",
+      "mouse.right"
+    ],
+    "ability": [
+      "key.q",
+      "pad.north"
+    ],
+    "jump": [
+      "key.space",
+      "pad.south"
+    ],
+    "pause": [
+      "key.escape"
+    ],
+    "confirm": [
+      "key.enter"
+    ]
+  },
+  "steps": [
+    {
+      "frames": 30
+    },
+    {
+      "assert": {
+        "label": "the hero starts with full health",
+        "entity": "Hero",
+        "component": "ActionHero",
+        "field": "health",
+        "equals": 150
+      }
+    },
+    {
+      "assert": {
+        "label": "three grunts to fight",
+        "entity": "Hero",
+        "component": "ActionHero",
+        "field": "enemiesLeft",
+        "equals": 3
+      }
+    },
+    {
+      "assert": {
+        "label": "locked on to the nearest grunt",
+        "entity": "Hero",
+        "component": "ActionHero",
+        "field": "lockTarget",
+        "equals": "Grunt 1"
+      }
+    },
+    {
+      "assert": {
+        "label": "the hero wears its cape",
+        "entity": "Hero/Cloth Cape",
+        "component": "Cloth",
+        "exists": true
+      }
+    },
+    {
+      "note": "Blaster: three shots at the nearest grunt as it comes."
+    },
+    {
+      "action": "fire",
+      "down": true
+    },
+    {
+      "frames": 8
+    },
+    {
+      "action": "fire",
+      "down": false
+    },
+    {
+      "frames": 12
+    },
+    {
+      "action": "fire",
+      "down": true
+    },
+    {
+      "frames": 8
+    },
+    {
+      "action": "fire",
+      "down": false
+    },
+    {
+      "frames": 12
+    },
+    {
+      "action": "fire",
+      "down": true
+    },
+    {
+      "frames": 8
+    },
+    {
+      "action": "fire",
+      "down": false
+    },
+    {
+      "frames": 12
+    },
+    {
+      "assert": {
+        "label": "three shots fired",
+        "entity": "Hero",
+        "component": "ActionHero",
+        "field": "shots",
+        "equals": 3
+      }
+    },
+    {
+      "assert": {
+        "label": "the shot grunt is dead",
+        "entity": "Grunt 1",
+        "component": "Health",
+        "field": "dead",
+        "equals": true
+      }
+    },
+    {
+      "assert": {
+        "label": "and falls as a ragdoll",
+        "entity": "Grunt 1",
+        "component": "Ragdoll",
+        "field": "mode",
+        "equals": "full"
+      }
+    },
+    {
+      "frames": 50
+    },
+    {
+      "note": "Two shots at the second grunt, then the sword."
+    },
+    {
+      "action": "fire",
+      "down": true
+    },
+    {
+      "frames": 8
+    },
+    {
+      "action": "fire",
+      "down": false
+    },
+    {
+      "frames": 12
+    },
+    {
+      "action": "fire",
+      "down": true
+    },
+    {
+      "frames": 8
+    },
+    {
+      "action": "fire",
+      "down": false
+    },
+    {
+      "frames": 12
+    },
+    {
+      "frames": 40
+    },
+    {
+      "action": "melee",
+      "down": true
+    },
+    {
+      "frames": 4
+    },
+    {
+      "action": "melee",
+      "down": false
+    },
+    {
+      "frames": 56
+    },
+    {
+      "assert": {
+        "label": "the sword finished the second grunt",
+        "entity": "Grunt 2",
+        "component": "Health",
+        "field": "dead",
+        "equals": true
+      }
+    },
+    {
+      "assert": {
+        "label": "one grunt left",
+        "entity": "Hero",
+        "component": "ActionHero",
+        "field": "enemiesLeft",
+        "equals": 1
+      }
+    },
+    {
+      "note": "Walk up the arena until the last grunt sees the hero, hit it with the Shockwave, then the sword."
+    },
+    {
+      "action": "forward",
+      "down": true
+    },
+    {
+      "frames": 90
+    },
+    {
+      "action": "forward",
+      "down": false
+    },
+    {
+      "assert": {
+        "label": "walked north",
+        "entity": "Hero",
+        "field": "position.z",
+        "max": 3
+      }
+    },
+    {
+      "frames": 60
+    },
+    {
+      "action": "ability",
+      "down": true
+    },
+    {
+      "frames": 4
+    },
+    {
+      "action": "ability",
+      "down": false
+    },
+    {
+      "frames": 150
+    },
+    {
+      "assert": {
+        "label": "the Shockwave was cast",
+        "entity": "Hero",
+        "component": "ActionHero",
+        "field": "casts",
+        "equals": 1
+      }
+    },
+    {
+      "assert": {
+        "label": "and hurt the last grunt",
+        "entity": "Grunt 3",
+        "component": "Health",
+        "field": "current",
+        "max": 59
+      }
+    },
+    {
+      "action": "melee",
+      "down": true
+    },
+    {
+      "frames": 4
+    },
+    {
+      "action": "melee",
+      "down": false
+    },
+    {
+      "frames": 56
+    },
+    {
+      "action": "melee",
+      "down": true
+    },
+    {
+      "frames": 4
+    },
+    {
+      "action": "melee",
+      "down": false
+    },
+    {
+      "frames": 56
+    },
+    {
+      "action": "melee",
+      "down": true
+    },
+    {
+      "frames": 4
+    },
+    {
+      "action": "melee",
+      "down": false
+    },
+    {
+      "frames": 56
+    },
+    {
+      "action": "melee",
+      "down": true
+    },
+    {
+      "frames": 4
+    },
+    {
+      "action": "melee",
+      "down": false
+    },
+    {
+      "frames": 56
+    },
+    {
+      "assert": {
+        "label": "every grunt is down",
+        "entity": "Hero",
+        "component": "ActionHero",
+        "field": "enemiesLeft",
+        "equals": 0
+      }
+    },
+    {
+      "assert": {
+        "label": "the arena is cleared",
+        "entity": "Hero",
+        "component": "ActionHero",
+        "field": "won",
+        "equals": true
+      }
+    },
+    {
+      "assert": {
+        "label": "the last grunt is a ragdoll",
+        "entity": "Grunt 3",
+        "component": "Ragdoll",
+        "field": "mode",
+        "equals": "full"
+      }
+    },
+    {
+      "assert": {
+        "label": "the hero survived",
+        "entity": "Hero",
+        "component": "ActionHero",
+        "field": "defeated",
+        "equals": false
+      }
+    },
+    {
+      "assert": {
+        "label": "the grunts landed punches",
+        "entity": "Hero",
+        "component": "Health",
+        "field": "current",
+        "max": 149.5,
+        "min": 60
+      }
+    }
+  ]
+}

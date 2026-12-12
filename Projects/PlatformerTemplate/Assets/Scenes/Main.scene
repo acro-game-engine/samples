@@ -1,0 +1,1447 @@
+{
+  "entities" : [
+    {
+      "components" : {
+        "Camera" : {
+          "clearColor" : [0.36, 0.62, 0.86, 1],
+          "far" : 200,
+          "fovY" : 0.75,
+          "isActive" : true,
+          "near" : 0.1,
+          "postFX" : "",
+          "reversedZ" : false
+        },
+        "Name" : {
+          "value" : "Main Camera"
+        },
+        "Transform" : {
+          "position" : [8, 5, 16],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 0,
+      "uid" : "bab6501ce3ac0312a26746c90cfe6af0"
+    },
+    {
+      "components" : {
+        "DirectionalLight" : {
+          "cascadeBlend" : 0.1,
+          "cascadeSplitLambda" : 0.9,
+          "castsShadows" : false,
+          "color" : [1, 1, 1],
+          "contactShadowLength" : 0.05,
+          "intensity" : 1.2,
+          "shadowBias" : 0.0005,
+          "shadowDistance" : 60,
+          "shadowExtent" : 30,
+          "shadowNormalOffset" : 1
+        },
+        "Name" : {
+          "value" : "Sun"
+        },
+        "Transform" : {
+          "position" : [0, 0, 0],
+          "rotation" : [-0.29220185, 0.14276372, -0.044161994, 0.9446091],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 1,
+      "uid" : "2097c0ccc84b98cb16f78c648b3a7f8a"
+    },
+    {
+      "components" : {
+        "Name" : {
+          "value" : "Environment"
+        },
+        "SceneEnvironment" : {
+          "ambientIntensity" : 0.9,
+          "environmentIntensity" : 1,
+          "environmentRotation" : 0,
+          "fogBaseHeight" : 0,
+          "fogColor" : [0.36, 0.62, 0.86],
+          "fogDensity" : 0,
+          "fogHeightFalloff" : 0,
+          "groundColor" : [0.12, 0.1, 0.09],
+          "imageBasedLighting" : true,
+          "proceduralSky" : {
+            "groundColor" : [0.13, 0.12, 0.11],
+            "horizonColor" : [0.55, 0.62, 0.74],
+            "sunGlow" : 0.5,
+            "sunIntensity" : 40,
+            "sunSize" : 0.012,
+            "zenithColor" : [0.12, 0.26, 0.62]
+          },
+          "sky" : "color",
+          "skyColor" : [0.36, 0.62, 0.86],
+          "skyProfile" : "",
+          "volumetricFog" : {
+            "anisotropy" : 0.5,
+            "enabled" : false,
+            "intensity" : 1,
+            "localLights" : true,
+            "maxDistance" : 100,
+            "steps" : 32
+          },
+          "wind" : {
+            "direction" : [1, 0, 0.35],
+            "gustiness" : 0.5,
+            "strength" : 0.5
+          }
+        },
+        "Transform" : {
+          "position" : [0, 0, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 2,
+      "uid" : "62bc504aca520fc4396e3223abb466f5"
+    },
+    {
+      "components" : {
+        "Name" : {
+          "value" : "Level"
+        },
+        "PrefabInstance" : {
+          "entities" : {
+            "05098e82fe1816a3b3ce8a6c24f63130" : {
+              "$ref" : "71bc00308b7127e6f2c30850e508938e"
+            },
+            "294319961fd6129736dd6521c90a937c" : {
+              "$ref" : "f231635af5172acdb1172579d3472dd0"
+            },
+            "29e2333ff6367e3257660570e49d8214" : {
+              "$ref" : "91691e3cf0ea8f73ec63e130c8f28ee8"
+            },
+            "410519095c5c11b869f57ccec9a4feda" : {
+              "$ref" : "f4c93d703bd4f85c29c499fc7f3d85ff"
+            },
+            "59d7783c2a3c0d9eac5e3ba946ecb5be" : {
+              "$ref" : "0efd9a1b7e7ce2fb894b71ef19d9925b"
+            },
+            "638b26d9b94e6853e668ea264c3b1bdc" : {
+              "$ref" : "1d6c5cc0f7b2c649a1b67a05ef589209"
+            },
+            "7744ad05c4b25b0f53a7c560cbd3c5aa" : {
+              "$ref" : "0d44676e307bc13abeb700df0dcef019"
+            },
+            "88ee5eb800b0f3409e8d6d96c623b464" : {
+              "$ref" : "28dffd8e83cf458b9451030b51a0c17f"
+            },
+            "8e8528039a56ab7f9c309b109a268cfc" : {
+              "$ref" : "7e73ab42209327119d41041fa7203c27"
+            },
+            "a20cf0504761a0bc44f87a0e65bcdc8f" : {
+              "$ref" : "c400e8e9accf0480f5948b376f7c4a0d"
+            },
+            "a9c672b0e369fdf6bed96aaba27df269" : {
+              "$ref" : "680069706f8d58965e7c6c04481e6640"
+            },
+            "a9e88d619ea4d4f9fb0fcf375a51bdea" : {
+              "$ref" : "1a70b06c35c4d71d990571f1ddae3992"
+            },
+            "ad8fede567d5dc1c797c9c5c1901a8db" : {
+              "$ref" : "d9420fc6cfc412a18b9dbaa968aed506"
+            },
+            "c3957f4c5f1468aad84914912bff2cc7" : {
+              "$ref" : "7effcab2dd270cf863279ad6cdcd9ccc"
+            },
+            "e0c987efa079efd89d5565a30c74323e" : {
+              "$ref" : "1d90c60b5e5ccfd60a8dae6b0cd8e59f"
+            },
+            "f08248d47f89230d1e50ff41af26ccb0" : {
+              "$ref" : "9545a95068236298b5a7da45e1f01caf"
+            },
+            "f2fa0d9c4003dfb2166c88fa62effd42" : {
+              "$ref" : "2e1a24395e253d1fa4bc5c2f54ef0837"
+            }
+          },
+          "overrides" : [],
+          "prefab" : "asset:e030400e30d3546b80f5169a81b5a877"
+        },
+        "Transform" : {
+          "position" : [0, 0, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 3,
+      "uid" : "2e1a24395e253d1fa4bc5c2f54ef0837"
+    },
+    {
+      "components" : {
+        "Name" : {
+          "value" : "Ground"
+        },
+        "Transform" : {
+          "position" : [0, 0, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 4,
+      "parent" : 3,
+      "uid" : "0efd9a1b7e7ce2fb894b71ef19d9925b"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:e030400e30d3546b80f5169a81b5a877#material/Ground",
+          "mesh" : "asset:e030400e30d3546b80f5169a81b5a877#mesh/Ground 0_0",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "chunk 0_0"
+        },
+        "Transform" : {
+          "position" : [0, 0, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 5,
+      "parent" : 4,
+      "uid" : "91691e3cf0ea8f73ec63e130c8f28ee8"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:e030400e30d3546b80f5169a81b5a877#material/Ground",
+          "mesh" : "asset:e030400e30d3546b80f5169a81b5a877#mesh/Ground 1_0",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "chunk 1_0"
+        },
+        "Transform" : {
+          "position" : [0, 0, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 6,
+      "parent" : 4,
+      "uid" : "7e73ab42209327119d41041fa7203c27"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:e030400e30d3546b80f5169a81b5a877#material/Ground",
+          "mesh" : "asset:e030400e30d3546b80f5169a81b5a877#mesh/Ground 2_0",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "chunk 2_0"
+        },
+        "Transform" : {
+          "position" : [0, 0, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 7,
+      "parent" : 4,
+      "uid" : "71bc00308b7127e6f2c30850e508938e"
+    },
+    {
+      "components" : {
+        "MeshRenderer" : {
+          "castsShadows" : true,
+          "emissiveStrength" : 1,
+          "emissiveTint" : [1, 1, 1],
+          "isVisible" : true,
+          "material" : "asset:e030400e30d3546b80f5169a81b5a877#material/Ground",
+          "mesh" : "asset:e030400e30d3546b80f5169a81b5a877#mesh/Ground 3_0",
+          "opacity" : 1,
+          "receivesShadows" : true,
+          "tint" : [1, 1, 1]
+        },
+        "Name" : {
+          "value" : "chunk 3_0"
+        },
+        "Transform" : {
+          "position" : [0, 0, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 8,
+      "parent" : 4,
+      "uid" : "680069706f8d58965e7c6c04481e6640"
+    },
+    {
+      "components" : {
+        "Name" : {
+          "value" : "Collision"
+        },
+        "Transform" : {
+          "position" : [0, 0, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 9,
+      "parent" : 3,
+      "uid" : "c400e8e9accf0480f5948b376f7c4a0d"
+    },
+    {
+      "components" : {
+        "Collider2D" : {
+          "density" : 1,
+          "friction" : 0.5,
+          "isOneWay" : false,
+          "isTrigger" : false,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0],
+          "restitution" : 0,
+          "rotation" : 0,
+          "shape" : {
+            "box" : {
+              "halfExtents" : [0.5, 7]
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Ground solid 0_0"
+        },
+        "Transform" : {
+          "position" : [0.5, 7, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 10,
+      "parent" : 9,
+      "uid" : "1d90c60b5e5ccfd60a8dae6b0cd8e59f"
+    },
+    {
+      "components" : {
+        "Collider2D" : {
+          "density" : 1,
+          "friction" : 0.5,
+          "isOneWay" : false,
+          "isTrigger" : false,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0],
+          "restitution" : 0,
+          "rotation" : 0,
+          "shape" : {
+            "box" : {
+              "halfExtents" : [0.5, 7]
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Ground solid 63_0"
+        },
+        "Transform" : {
+          "position" : [63.5, 7, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 11,
+      "parent" : 9,
+      "uid" : "0d44676e307bc13abeb700df0dcef019"
+    },
+    {
+      "components" : {
+        "Collider2D" : {
+          "density" : 1,
+          "friction" : 0.5,
+          "isOneWay" : false,
+          "isTrigger" : false,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0],
+          "restitution" : 0,
+          "rotation" : 0,
+          "shape" : {
+            "box" : {
+              "halfExtents" : [1.5, 2]
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Ground solid 12_10"
+        },
+        "Transform" : {
+          "position" : [13.5, 2, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 12,
+      "parent" : 9,
+      "uid" : "1d6c5cc0f7b2c649a1b67a05ef589209"
+    },
+    {
+      "components" : {
+        "Collider2D" : {
+          "density" : 1,
+          "friction" : 0.5,
+          "isOneWay" : false,
+          "isTrigger" : false,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0],
+          "restitution" : 0,
+          "rotation" : 0,
+          "shape" : {
+            "box" : {
+              "halfExtents" : [0.5, 1.5]
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Ground solid 44_11"
+        },
+        "Transform" : {
+          "position" : [44.5, 1.5, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 13,
+      "parent" : 9,
+      "uid" : "f231635af5172acdb1172579d3472dd0"
+    },
+    {
+      "components" : {
+        "Collider2D" : {
+          "density" : 1,
+          "friction" : 0.5,
+          "isOneWay" : false,
+          "isTrigger" : false,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0],
+          "restitution" : 0,
+          "rotation" : 0,
+          "shape" : {
+            "box" : {
+              "halfExtents" : [5.5, 1]
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Ground solid 1_12"
+        },
+        "Transform" : {
+          "position" : [6.5, 1, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 14,
+      "parent" : 9,
+      "uid" : "f4c93d703bd4f85c29c499fc7f3d85ff"
+    },
+    {
+      "components" : {
+        "Collider2D" : {
+          "density" : 1,
+          "friction" : 0.5,
+          "isOneWay" : false,
+          "isTrigger" : false,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0],
+          "restitution" : 0,
+          "rotation" : 0,
+          "shape" : {
+            "box" : {
+              "halfExtents" : [3.5, 1]
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Ground solid 15_12"
+        },
+        "Transform" : {
+          "position" : [18.5, 1, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 15,
+      "parent" : 9,
+      "uid" : "9545a95068236298b5a7da45e1f01caf"
+    },
+    {
+      "components" : {
+        "Collider2D" : {
+          "density" : 1,
+          "friction" : 0.5,
+          "isOneWay" : false,
+          "isTrigger" : false,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0],
+          "restitution" : 0,
+          "rotation" : 0,
+          "shape" : {
+            "box" : {
+              "halfExtents" : [9.5, 1]
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Ground solid 25_12"
+        },
+        "Transform" : {
+          "position" : [34.5, 1, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 16,
+      "parent" : 9,
+      "uid" : "28dffd8e83cf458b9451030b51a0c17f"
+    },
+    {
+      "components" : {
+        "Collider2D" : {
+          "density" : 1,
+          "friction" : 0.5,
+          "isOneWay" : false,
+          "isTrigger" : false,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0],
+          "restitution" : 0,
+          "rotation" : 0,
+          "shape" : {
+            "box" : {
+              "halfExtents" : [9, 1]
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Ground solid 45_12"
+        },
+        "Transform" : {
+          "position" : [54, 1, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 17,
+      "parent" : 9,
+      "uid" : "d9420fc6cfc412a18b9dbaa968aed506"
+    },
+    {
+      "components" : {
+        "Collider2D" : {
+          "density" : 1,
+          "friction" : 0.5,
+          "isOneWay" : true,
+          "isTrigger" : false,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0],
+          "restitution" : 0,
+          "rotation" : 0,
+          "shape" : {
+            "box" : {
+              "halfExtents" : [1.5, 0.125]
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Ground platform 35_8"
+        },
+        "Transform" : {
+          "position" : [36.5, 5.875, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 18,
+      "parent" : 9,
+      "uid" : "7effcab2dd270cf863279ad6cdcd9ccc"
+    },
+    {
+      "components" : {
+        "Collider2D" : {
+          "density" : 1,
+          "friction" : 0.5,
+          "isOneWay" : true,
+          "isTrigger" : false,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0],
+          "restitution" : 0,
+          "rotation" : 0,
+          "shape" : {
+            "box" : {
+              "halfExtents" : [2, 0.125]
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Ground platform 29_10"
+        },
+        "Transform" : {
+          "position" : [31, 3.875, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 19,
+      "parent" : 9,
+      "uid" : "1a70b06c35c4d71d990571f1ddae3992"
+    },
+    {
+      "components" : {
+        "Collider2D" : {
+          "density" : 1,
+          "friction" : 0,
+          "isOneWay" : false,
+          "isTrigger" : false,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0.45],
+          "restitution" : 0,
+          "rotation" : 0,
+          "shape" : {
+            "box" : {
+              "halfExtents" : [0.3, 0.45]
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Player"
+        },
+        "PlatformerPlayer" : {
+          "airAcceleration" : 50,
+          "apexGravity" : 0.5,
+          "apexSpeed" : 2,
+          "bufferLeft" : 0,
+          "bufferedJumps" : 0,
+          "coins" : 0,
+          "coyoteJumps" : 0,
+          "coyoteLeft" : 0,
+          "coyoteTime" : 0.1,
+          "deaths" : 0,
+          "facing" : 1,
+          "fallGravity" : 1.6,
+          "finished" : false,
+          "groundAcceleration" : 80,
+          "groundBraking" : 100,
+          "halfWidth" : 0.3,
+          "isGrounded" : false,
+          "jumpBuffer" : 0.12,
+          "jumpCut" : 0.4,
+          "jumpHeight" : 3.2,
+          "jumpHeld" : false,
+          "jumps" : 0,
+          "killHeight" : -6,
+          "lastJumpHeight" : 0,
+          "maxFallSpeed" : 20,
+          "move" : 0,
+          "peakY" : 0,
+          "pressedAirborne" : false,
+          "rising" : false,
+          "runSpeed" : 7,
+          "takeoffY" : 0,
+          "timeToApex" : 0.4
+        },
+        "RigidBody2D" : {
+          "allowSleep" : false,
+          "angularDamping" : 0.05,
+          "angularVelocity" : 0,
+          "fixedRotation" : true,
+          "gravityScale" : 0,
+          "interpolation" : "on",
+          "linearDamping" : 0,
+          "linearVelocity" : [0, 0],
+          "motion" : "dynamic",
+          "startsAsleep" : false
+        },
+        "Sprite" : {
+          "atlas" : "Sprites/Hero.sprite",
+          "blend" : "alpha",
+          "flipX" : false,
+          "flipY" : false,
+          "frame" : 0,
+          "order" : 10,
+          "tint" : [1, 1, 1, 1],
+          "visible" : true
+        },
+        "SpriteAnimator" : {
+          "clips" : [
+            {
+              "events" : [],
+              "fps" : 2.5,
+              "frames" : [0, 1],
+              "mode" : "loop",
+              "name" : "idle"
+            },
+            {
+              "events" : [],
+              "fps" : 11.111111,
+              "frames" : [2, 3, 4, 5],
+              "mode" : "loop",
+              "name" : "run"
+            },
+            {
+              "events" : [],
+              "fps" : 10,
+              "frames" : [6],
+              "mode" : "once",
+              "name" : "jump"
+            },
+            {
+              "events" : [],
+              "fps" : 10,
+              "frames" : [7],
+              "mode" : "once",
+              "name" : "fall"
+            }
+          ],
+          "current" : "idle",
+          "isPlaying" : true,
+          "speed" : 1,
+          "time" : 0
+        },
+        "Transform" : {
+          "position" : [3, 2, 0.2],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 20,
+      "uid" : "252a2389e91211cdfe89a60377acf6c3"
+    },
+    {
+      "components" : {
+        "Collectible" : {
+          "bob" : 0.08,
+          "collected" : false,
+          "value" : 1
+        },
+        "Collider2D" : {
+          "density" : 1,
+          "friction" : 0.5,
+          "isOneWay" : false,
+          "isTrigger" : true,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0],
+          "restitution" : 0,
+          "rotation" : 0,
+          "shape" : {
+            "circle" : {
+              "radius" : 0.35
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Coin 1"
+        },
+        "Sprite" : {
+          "atlas" : "Sprites/Coin.sprite",
+          "blend" : "alpha",
+          "flipX" : false,
+          "flipY" : false,
+          "frame" : 0,
+          "order" : 5,
+          "tint" : [1, 1, 1, 1],
+          "visible" : true
+        },
+        "SpriteAnimator" : {
+          "clips" : [
+            {
+              "events" : [],
+              "fps" : 50,
+              "frames" : [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                1,
+                2,
+                2,
+                2,
+                2,
+                2,
+                3,
+                3,
+                3,
+                3,
+                3
+              ],
+              "mode" : "loop",
+              "name" : "spin"
+            }
+          ],
+          "current" : "spin",
+          "isPlaying" : true,
+          "speed" : 1,
+          "time" : 0
+        },
+        "Transform" : {
+          "position" : [6.5, 2.6, 0.2],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 21,
+      "uid" : "80e9616ca0e6fbf953ad53b6fcb53abe"
+    },
+    {
+      "components" : {
+        "Collectible" : {
+          "bob" : 0.08,
+          "collected" : false,
+          "value" : 1
+        },
+        "Collider2D" : {
+          "density" : 1,
+          "friction" : 0.5,
+          "isOneWay" : false,
+          "isTrigger" : true,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0],
+          "restitution" : 0,
+          "rotation" : 0,
+          "shape" : {
+            "circle" : {
+              "radius" : 0.35
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Coin 2"
+        },
+        "Sprite" : {
+          "atlas" : "Sprites/Coin.sprite",
+          "blend" : "alpha",
+          "flipX" : false,
+          "flipY" : false,
+          "frame" : 0,
+          "order" : 5,
+          "tint" : [1, 1, 1, 1],
+          "visible" : true
+        },
+        "SpriteAnimator" : {
+          "clips" : [
+            {
+              "events" : [],
+              "fps" : 50,
+              "frames" : [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                1,
+                2,
+                2,
+                2,
+                2,
+                2,
+                3,
+                3,
+                3,
+                3,
+                3
+              ],
+              "mode" : "loop",
+              "name" : "spin"
+            }
+          ],
+          "current" : "spin",
+          "isPlaying" : true,
+          "speed" : 1,
+          "time" : 0
+        },
+        "Transform" : {
+          "position" : [9.5, 4.8, 0.2],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 22,
+      "uid" : "78f70bd2e1ed3991345ece34e34f1b7e"
+    },
+    {
+      "components" : {
+        "Collectible" : {
+          "bob" : 0.08,
+          "collected" : false,
+          "value" : 1
+        },
+        "Collider2D" : {
+          "density" : 1,
+          "friction" : 0.5,
+          "isOneWay" : false,
+          "isTrigger" : true,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0],
+          "restitution" : 0,
+          "rotation" : 0,
+          "shape" : {
+            "circle" : {
+              "radius" : 0.35
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Coin 3"
+        },
+        "Sprite" : {
+          "atlas" : "Sprites/Coin.sprite",
+          "blend" : "alpha",
+          "flipX" : false,
+          "flipY" : false,
+          "frame" : 0,
+          "order" : 5,
+          "tint" : [1, 1, 1, 1],
+          "visible" : true
+        },
+        "SpriteAnimator" : {
+          "clips" : [
+            {
+              "events" : [],
+              "fps" : 50,
+              "frames" : [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                1,
+                2,
+                2,
+                2,
+                2,
+                2,
+                3,
+                3,
+                3,
+                3,
+                3
+              ],
+              "mode" : "loop",
+              "name" : "spin"
+            }
+          ],
+          "current" : "spin",
+          "isPlaying" : true,
+          "speed" : 1,
+          "time" : 0
+        },
+        "Transform" : {
+          "position" : [13.5, 4.6, 0.2],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 23,
+      "uid" : "902a6e2de5906b4ab96462f5a75ca07c"
+    },
+    {
+      "components" : {
+        "Collectible" : {
+          "bob" : 0.08,
+          "collected" : false,
+          "value" : 1
+        },
+        "Collider2D" : {
+          "density" : 1,
+          "friction" : 0.5,
+          "isOneWay" : false,
+          "isTrigger" : true,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0],
+          "restitution" : 0,
+          "rotation" : 0,
+          "shape" : {
+            "circle" : {
+              "radius" : 0.35
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Coin 4"
+        },
+        "Sprite" : {
+          "atlas" : "Sprites/Coin.sprite",
+          "blend" : "alpha",
+          "flipX" : false,
+          "flipY" : false,
+          "frame" : 0,
+          "order" : 5,
+          "tint" : [1, 1, 1, 1],
+          "visible" : true
+        },
+        "SpriteAnimator" : {
+          "clips" : [
+            {
+              "events" : [],
+              "fps" : 50,
+              "frames" : [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                1,
+                2,
+                2,
+                2,
+                2,
+                2,
+                3,
+                3,
+                3,
+                3,
+                3
+              ],
+              "mode" : "loop",
+              "name" : "spin"
+            }
+          ],
+          "current" : "spin",
+          "isPlaying" : true,
+          "speed" : 1,
+          "time" : 0
+        },
+        "Transform" : {
+          "position" : [30.5, 4.6, 0.2],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 24,
+      "uid" : "ee4fb4bdefceaae29f64f9d94fe1f9b5"
+    },
+    {
+      "components" : {
+        "Collectible" : {
+          "bob" : 0.08,
+          "collected" : false,
+          "value" : 1
+        },
+        "Collider2D" : {
+          "density" : 1,
+          "friction" : 0.5,
+          "isOneWay" : false,
+          "isTrigger" : true,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0],
+          "restitution" : 0,
+          "rotation" : 0,
+          "shape" : {
+            "circle" : {
+              "radius" : 0.35
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Coin 5"
+        },
+        "Sprite" : {
+          "atlas" : "Sprites/Coin.sprite",
+          "blend" : "alpha",
+          "flipX" : false,
+          "flipY" : false,
+          "frame" : 0,
+          "order" : 5,
+          "tint" : [1, 1, 1, 1],
+          "visible" : true
+        },
+        "SpriteAnimator" : {
+          "clips" : [
+            {
+              "events" : [],
+              "fps" : 50,
+              "frames" : [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                1,
+                2,
+                2,
+                2,
+                2,
+                2,
+                3,
+                3,
+                3,
+                3,
+                3
+              ],
+              "mode" : "loop",
+              "name" : "spin"
+            }
+          ],
+          "current" : "spin",
+          "isPlaying" : true,
+          "speed" : 1,
+          "time" : 0
+        },
+        "Transform" : {
+          "position" : [36.5, 6.6, 0.2],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 25,
+      "uid" : "566a09aeefeca9ee80d5563977ea62fc"
+    },
+    {
+      "components" : {
+        "Collectible" : {
+          "bob" : 0.08,
+          "collected" : false,
+          "value" : 1
+        },
+        "Collider2D" : {
+          "density" : 1,
+          "friction" : 0.5,
+          "isOneWay" : false,
+          "isTrigger" : true,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0],
+          "restitution" : 0,
+          "rotation" : 0,
+          "shape" : {
+            "circle" : {
+              "radius" : 0.35
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Coin 6"
+        },
+        "Sprite" : {
+          "atlas" : "Sprites/Coin.sprite",
+          "blend" : "alpha",
+          "flipX" : false,
+          "flipY" : false,
+          "frame" : 0,
+          "order" : 5,
+          "tint" : [1, 1, 1, 1],
+          "visible" : true
+        },
+        "SpriteAnimator" : {
+          "clips" : [
+            {
+              "events" : [],
+              "fps" : 50,
+              "frames" : [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1,
+                1,
+                1,
+                1,
+                2,
+                2,
+                2,
+                2,
+                2,
+                3,
+                3,
+                3,
+                3,
+                3
+              ],
+              "mode" : "loop",
+              "name" : "spin"
+            }
+          ],
+          "current" : "spin",
+          "isPlaying" : true,
+          "speed" : 1,
+          "time" : 0
+        },
+        "Transform" : {
+          "position" : [44.5, 4.8, 0.2],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 26,
+      "uid" : "76d99ec29b309e310344823296e95cee"
+    },
+    {
+      "components" : {
+        "Collider2D" : {
+          "density" : 1,
+          "friction" : 0.5,
+          "isOneWay" : false,
+          "isTrigger" : true,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0.2],
+          "restitution" : 0,
+          "rotation" : 0,
+          "shape" : {
+            "box" : {
+              "halfExtents" : [0.4, 0.18]
+            }
+          }
+        },
+        "Hazard" : {
+
+        },
+        "Name" : {
+          "value" : "Spikes"
+        },
+        "Sprite" : {
+          "atlas" : "Sprites/Spikes.sprite",
+          "blend" : "alpha",
+          "flipX" : false,
+          "flipY" : false,
+          "frame" : 0,
+          "order" : 4,
+          "tint" : [1, 1, 1, 1],
+          "visible" : true
+        },
+        "Transform" : {
+          "position" : [9.5, 2, 0.2],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 27,
+      "uid" : "9517c39a2c65e736564f2ea907a5fd45"
+    },
+    {
+      "components" : {
+        "Checkpoint" : {
+          "reached" : false,
+          "reachedTint" : [0.4, 1.4, 0.5, 1]
+        },
+        "Collider2D" : {
+          "density" : 1,
+          "friction" : 0.5,
+          "isOneWay" : false,
+          "isTrigger" : true,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0.3, 1],
+          "restitution" : 0,
+          "rotation" : 0,
+          "shape" : {
+            "box" : {
+              "halfExtents" : [0.5, 1]
+            }
+          }
+        },
+        "Name" : {
+          "value" : "Checkpoint"
+        },
+        "Sprite" : {
+          "atlas" : "Sprites/Flag.sprite",
+          "blend" : "alpha",
+          "flipX" : false,
+          "flipY" : false,
+          "frame" : 0,
+          "order" : 3,
+          "tint" : [1, 1, 1, 1],
+          "visible" : true
+        },
+        "SpriteAnimator" : {
+          "clips" : [
+            {
+              "events" : [],
+              "fps" : 4,
+              "frames" : [0, 1],
+              "mode" : "loop",
+              "name" : "wave"
+            }
+          ],
+          "current" : "wave",
+          "isPlaying" : true,
+          "speed" : 1,
+          "time" : 0
+        },
+        "Transform" : {
+          "position" : [18.5, 2, 0.2],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 28,
+      "uid" : "dc15b4132c9c809da564fa0e4ea7872b"
+    },
+    {
+      "components" : {
+        "Collider2D" : {
+          "density" : 1,
+          "friction" : 0.5,
+          "isOneWay" : false,
+          "isTrigger" : true,
+          "layer" : 1,
+          "mask" : 4294967295,
+          "offset" : [0, 0],
+          "restitution" : 0,
+          "rotation" : 0,
+          "shape" : {
+            "box" : {
+              "halfExtents" : [0.6, 1.2]
+            }
+          }
+        },
+        "Goal" : {
+          "reached" : false,
+          "spin" : 1.5
+        },
+        "Name" : {
+          "value" : "Goal"
+        },
+        "Sprite" : {
+          "atlas" : "Sprites/Star.sprite",
+          "blend" : "alpha",
+          "flipX" : false,
+          "flipY" : false,
+          "frame" : 0,
+          "order" : 6,
+          "tint" : [1, 1, 1, 1],
+          "visible" : true
+        },
+        "Transform" : {
+          "position" : [56.5, 2.9, 0.2],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1.5, 1.5, 1]
+        }
+      },
+      "id" : 29,
+      "uid" : "5585ab8a8ee370df13309957ab534437"
+    },
+    {
+      "components" : {
+        "CameraRig" : {
+          "autoRecenter" : true,
+          "blendCurve" : "cubicInOut",
+          "blendTime" : 0.6,
+          "blendWeight" : 0,
+          "camera" : null,
+          "cameraPosition" : [0, 0, 0],
+          "collision" : false,
+          "collisionMask" : 4294967295,
+          "collisionRadius" : 0.2,
+          "deadZone" : [0.5, 1],
+          "distance" : 16,
+          "easeOutTime" : 0.5,
+          "enabled" : true,
+          "headBob" : 0.04,
+          "headBobFrequency" : 1.4,
+          "inputEnabled" : true,
+          "invertX" : false,
+          "invertY" : false,
+          "isLive" : false,
+          "lookAhead" : 2.5,
+          "lookAheadTime" : 0.6,
+          "maxDistance" : 30,
+          "minDistance" : 1,
+          "mode" : "sideScroller",
+          "mouseOrbit" : true,
+          "mouseSensitivity" : 0.2,
+          "orbitAction" : "look",
+          "orbitSpeed" : 150,
+          "pitch" : 4,
+          "priority" : 0,
+          "probeEnd" : [0, 0, 0],
+          "probeHit" : false,
+          "probeStart" : [0, 0, 0],
+          "pullInTime" : 0.04,
+          "recenterAction" : "recenter",
+          "recenterDelay" : 1.5,
+          "recenterTime" : 0.5,
+          "rotateTarget" : false,
+          "shoulderOffset" : [0.5, 0.15, 0],
+          "sideDirection" : [0, 0, 1],
+          "target" : {
+            "$ref" : "252a2389e91211cdfe89a60377acf6c3"
+          },
+          "targetOffset" : [0, 1.5, 0],
+          "zoomAction" : "zoom",
+          "zoomSpeed" : 4
+        },
+        "Name" : {
+          "value" : "Camera Rig"
+        },
+        "Transform" : {
+          "position" : [0, 0, 0],
+          "rotation" : [0, 0, 0, 1],
+          "scale" : [1, 1, 1]
+        }
+      },
+      "id" : 30,
+      "uid" : "7fb6cbec85fa12d81a7a8e58458a20fa"
+    }
+  ],
+  "format" : "Acro.Scene",
+  "version" : 2
+}

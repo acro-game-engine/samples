@@ -1,0 +1,11 @@
+{
+  "name": "Blaster",
+  "fireMode": "semi",
+  "fireRate": 240,
+  "range": 40,
+  "damage": {"amount": 20, "type": "energy", "knockback": 1, "falloffStart": 15, "falloffEnd": 40, "falloffMin": 0.6},
+  "recoil": {"vertical": 0.6, "horizontal": 0.2, "recovery": 12},
+  "spread": {"base": 0.2, "perShot": 0.3, "max": 2, "recovery": 8},
+  "ammo": {"magazine": 8, "reloadTime": 1.2, "autoReload": true},
+  "aim": {"ik": "Aim", "bones": ["spine", "chest", "upperArm.L"], "weight": 0.8}
+}

@@ -47,6 +47,9 @@ let wasmTargets: [Target] = wasmBuild
                          swiftSettings: [.enableExperimentalFeature("Extern")] + wasmFoundationSettings)]
     : []
 
+// The file the editor and GameRunner generate in a game target's folder (the engine's ScriptRegistry).
+let templateScriptRegistry = "ScriptRegistry.generated.swift"
+
 let package = Package(
     name: "AcroSamples",
     platforms: [.macOS(.v14)],
@@ -68,5 +71,15 @@ let package = Package(
         .target(name: "SampleGame", dependencies: [engine] + wasiFoundationDependency, swiftSettings: wasmFoundationSettings),
         // Orbfall: a peg-clearing arcade game.
         .target(name: "Orbfall", dependencies: [engine]),
+        // The project templates (the editor's New Project, engine Roadmap 9B): each folder in
+        // Projects/ is a project with a package of its own, which is what a new project gets. Their
+        // game code is built here too, for TemplateTests, without the generated script registry
+        // (its entry point is the same symbol in every game, so two of them can't be linked together).
+        .target(name: "ActionTemplate", dependencies: [engine], path: "Projects/ActionTemplate/Sources/ActionTemplate",
+                exclude: [templateScriptRegistry]),
+        .target(name: "PlatformerTemplate", dependencies: [engine], path: "Projects/PlatformerTemplate/Sources/PlatformerTemplate",
+                exclude: [templateScriptRegistry]),
+        // Plays every template's playtests headless with its scripts (`swift test --filter Template9B`).
+        .testTarget(name: "TemplateTests", dependencies: [engine, "ActionTemplate", "PlatformerTemplate"]),
     ]
 )

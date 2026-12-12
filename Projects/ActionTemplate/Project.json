@@ -1,0 +1,20 @@
+{
+  "build" : {
+    "scenes" : [
+      "Scenes/Title.scene",
+      "Scenes/Arena.scene"
+    ]
+  },
+  "format" : "Acro.Project",
+  "game" : {
+    "package" : ".",
+    "target" : "ActionTemplate"
+  },
+  "name" : "Action",
+  "runtime" : {
+    "window" : {
+      "title" : "Action"
+    }
+  },
+  "version" : 1
+}

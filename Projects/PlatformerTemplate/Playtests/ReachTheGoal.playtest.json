@@ -1,0 +1,189 @@
+{
+  "format": "Acro.Playtest",
+  "version": 1,
+  "name": "Run the level: jump the spikes onto the step, clear the pit, climb the one-way platforms, hop the block and touch the goal with every coin",
+  "scene": "Scenes/Main.scene",
+  "actions": {
+    "left": [
+      "key.a",
+      "key.left",
+      "pad.dpadLeft"
+    ],
+    "right": [
+      "key.d",
+      "key.right",
+      "pad.dpadRight"
+    ],
+    "jump": [
+      "key.space",
+      "pad.south"
+    ]
+  },
+  "steps": [
+    {
+      "frames": 1
+    },
+    {
+      "frames": 4
+    },
+    {
+      "assert": {
+        "label": "the player starts on the ground",
+        "entity": "Player",
+        "component": "PlatformerPlayer",
+        "field": "isGrounded",
+        "equals": true
+      }
+    },
+    {
+      "note": "Hold right the whole way; each jump is held 0.45 s (a full jump)."
+    },
+    {
+      "action": "right",
+      "down": true
+    },
+    {
+      "frames": 43
+    },
+    {
+      "note": "Jump the spikes: the coin above them, then land on the step and take its coin."
+    },
+    {
+      "action": "jump",
+      "duration": 0.45
+    },
+    {
+      "frames": 114
+    },
+    {
+      "assert": {
+        "label": "three coins by the step",
+        "entity": "Player",
+        "component": "PlatformerPlayer",
+        "field": "coins",
+        "equals": 3
+      }
+    },
+    {
+      "assert": {
+        "label": "the spikes didn't get us",
+        "entity": "Player",
+        "component": "PlatformerPlayer",
+        "field": "deaths",
+        "equals": 0
+      }
+    },
+    {
+      "assert": {
+        "label": "passed the checkpoint",
+        "entity": "Checkpoint",
+        "component": "Checkpoint",
+        "field": "reached",
+        "equals": true
+      }
+    },
+    {
+      "note": "Clear the pit."
+    },
+    {
+      "action": "jump",
+      "duration": 0.45
+    },
+    {
+      "frames": 52
+    },
+    {
+      "note": "Up onto the first one-way platform and its coin..."
+    },
+    {
+      "action": "jump",
+      "duration": 0.45
+    },
+    {
+      "frames": 47
+    },
+    {
+      "note": "...then the higher one."
+    },
+    {
+      "action": "jump",
+      "duration": 0.45
+    },
+    {
+      "frames": 84
+    },
+    {
+      "assert": {
+        "label": "five coins after the platforms",
+        "entity": "Player",
+        "component": "PlatformerPlayer",
+        "field": "coins",
+        "equals": 5
+      }
+    },
+    {
+      "note": "Hop the block (and the last coin) and run to the goal."
+    },
+    {
+      "action": "jump",
+      "duration": 0.45
+    },
+    {
+      "frames": 130
+    },
+    {
+      "assert": {
+        "label": "the level is finished",
+        "entity": "Player",
+        "component": "PlatformerPlayer",
+        "field": "finished",
+        "equals": true
+      }
+    },
+    {
+      "assert": {
+        "label": "the goal star was touched",
+        "entity": "Goal",
+        "component": "Goal",
+        "field": "reached",
+        "equals": true
+      }
+    },
+    {
+      "assert": {
+        "label": "every coin collected",
+        "entity": "Player",
+        "component": "PlatformerPlayer",
+        "field": "coins",
+        "equals": 6
+      }
+    },
+    {
+      "assert": {
+        "label": "no coins left in the level",
+        "count": {
+          "component": "Collectible"
+        },
+        "equals": 0
+      }
+    },
+    {
+      "assert": {
+        "label": "no deaths on the way",
+        "entity": "Player",
+        "component": "PlatformerPlayer",
+        "field": "deaths",
+        "equals": 0
+      }
+    },
+    {
+      "assert": {
+        "label": "stopped at the goal",
+        "entity": "Player",
+        "field": "position.x",
+        "min": 55.5,
+        "max": 57.5
+      }
+    }
+  ]
+}

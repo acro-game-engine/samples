@@ -1,0 +1,77 @@
+{
+  "format": "Acro.Playtest",
+  "version": 1,
+  "name": "The title screen shows the main menu over the hero, with nothing to play yet (New Game, a UI click, is checked by TemplateTests: menus aren't clicked headless)",
+  "scene": "Scenes/Title.scene",
+  "actions": {
+    "forward": [
+      "key.w",
+      "key.up"
+    ],
+    "back": [
+      "key.s",
+      "key.down"
+    ],
+    "left": [
+      "key.a",
+      "key.left"
+    ],
+    "right": [
+      "key.d",
+      "key.right"
+    ],
+    "melee": [
+      "key.j",
+      "pad.west"
+    ],
+    "fire": [
+      "key.k",
+      "mouse.right"
+    ],
+    "ability": [
+      "key.q",
+      "pad.north"
+    ],
+    "jump": [
+      "key.space",
+      "pad.south"
+    ],
+    "pause": [
+      "key.escape"
+    ],
+    "confirm": [
+      "key.enter"
+    ]
+  },
+  "steps": [
+    {
+      "frames": 30
+    },
+    {
+      "assert": {
+        "label": "the main menu is up",
+        "entity": "Main Menu",
+        "component": "UILayoutPlayer",
+        "field": "layout",
+        "equals": "UI/Title.ui"
+      }
+    },
+    {
+      "assert": {
+        "label": "the hero stands there, not playable",
+        "count": {
+          "component": "ActionHero"
+        },
+        "equals": 0
+      }
+    },
+    {
+      "assert": {
+        "label": "the hero is in the scene",
+        "entity": "Hero",
+        "component": "Health",
+        "exists": true
+      }
+    }
+  ]
+}

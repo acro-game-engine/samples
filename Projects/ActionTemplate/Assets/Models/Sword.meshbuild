@@ -1,0 +1,9 @@
+{
+  "parts": [
+    {"name": "Grip", "shape": "cylinder", "size": [0.035, 0.16, 0.035], "position": [0, 0, 0], "color": [0.25, 0.15, 0.08], "roughness": 0.8},
+    {"name": "Pommel", "shape": "sphere", "size": [0.05, 0.05, 0.05], "position": [0, -0.09, 0], "color": [0.75, 0.6, 0.25], "metallic": 1, "roughness": 0.35},
+    {"name": "Guard", "shape": "box", "size": [0.2, 0.03, 0.05], "position": [0, 0.095, 0], "bevel": 0.008, "color": [0.75, 0.6, 0.25], "metallic": 1, "roughness": 0.35},
+    {"name": "Blade", "shape": "box", "size": [0.055, 0.78, 0.012], "position": [0, 0.5, 0], "color": [0.82, 0.84, 0.88], "metallic": 1, "roughness": 0.22},
+    {"name": "Tip", "shape": "wedge", "size": [0.055, 0.09, 0.012], "position": [0, 0.935, 0], "color": [0.82, 0.84, 0.88], "metallic": 1, "roughness": 0.22}
+  ]
+}
