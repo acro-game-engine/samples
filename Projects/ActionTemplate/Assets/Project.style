@@ -1,0 +1,45 @@
+{
+  "colors" : "palette",
+  "edgeWear" : 0.4,
+  "metalness" : "binary",
+  "palette" : {
+    "ash" : "#333333",
+    "blue" : "#334c8c",
+    "charcoal" : "#332e29",
+    "crimson" : "#8c141a",
+    "darkLeather" : "#261a14",
+    "earth" : "#4c3829",
+    "energy" : "#33ccff",
+    "gold" : "#bf9940",
+    "gunmetal" : "#333842",
+    "hair" : "#291a0f",
+    "iron" : "#1f1f24",
+    "leather" : "#402614",
+    "rust" : "#8c3326",
+    "steel" : "#d1d6e0",
+    "stone" : "#807566",
+    "stoneDark" : "#6b665c",
+    "stoneLight" : "#8c8575",
+    "wood" : "#8c6133"
+  },
+  "palettes" : {
+    "eyes" : {
+      "green" : "#40664c",
+      "yellow" : "#e6cc1a"
+    },
+    "hair" : {
+      "dark" : "#291a0f",
+      "root" : "#332114",
+      "tip" : "#6b4a2b"
+    },
+    "skin" : {
+      "fair" : "#d9a885",
+      "orc" : "#739e52"
+    }
+  },
+  "preset" : "stylized",
+  "roughness" : [0.3, 1],
+  "saturation" : [0, 0.9],
+  "texelDensity" : 256,
+  "value" : [0.05, 1]
+}
