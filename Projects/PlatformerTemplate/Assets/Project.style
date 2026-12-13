@@ -1,0 +1,28 @@
+{
+  "colors" : "palette",
+  "metalness" : "none",
+  "palette" : {
+    "black" : "#000000",
+    "blue" : "#29adff",
+    "brown" : "#ab5236",
+    "darkBlue" : "#1d2b53",
+    "darkGray" : "#5f574f",
+    "darkGreen" : "#008751",
+    "darkPurple" : "#7e2553",
+    "green" : "#00e436",
+    "lavender" : "#83769c",
+    "lightGray" : "#c2c3c7",
+    "orange" : "#ffa300",
+    "peach" : "#ffccaa",
+    "pink" : "#ff77a8",
+    "red" : "#ff004d",
+    "white" : "#fff1e8",
+    "yellow" : "#ffec27"
+  },
+  "pixelArt" : {
+    "paletteLock" : true,
+    "pixelsPerUnit" : 16
+  },
+  "preset" : "pixelArt",
+  "roughness" : [0.8, 1]
+}

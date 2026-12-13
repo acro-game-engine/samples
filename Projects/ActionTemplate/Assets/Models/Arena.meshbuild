@@ -1,15 +1,15 @@
 {
   "parts": [
-    {"name": "Floor", "shape": "box", "size": [32, 0.5, 32], "position": [0, -0.25, 0], "color": [0.42, 0.4, 0.36], "look": "stone", "roughness": 0.9},
-    {"name": "Wall North", "shape": "box", "size": [32, 1.4, 1], "position": [0, 0.7, -15.5], "bevel": 0.05, "color": [0.5, 0.46, 0.4], "look": "stone"},
-    {"name": "Wall South", "shape": "box", "size": [32, 1.4, 1], "position": [0, 0.7, 15.5], "bevel": 0.05, "color": [0.5, 0.46, 0.4], "look": "stone"},
-    {"name": "Wall West", "shape": "box", "size": [1, 1.4, 30], "position": [-15.5, 0.7, 0], "bevel": 0.05, "color": [0.5, 0.46, 0.4], "look": "stone"},
-    {"name": "Wall East", "shape": "box", "size": [1, 1.4, 30], "position": [15.5, 0.7, 0], "bevel": 0.05, "color": [0.5, 0.46, 0.4], "look": "stone"},
-    {"name": "Pillar", "shape": "cylinder", "size": [1.2, 3.5, 1.2], "position": [-8, 1.75, -8], "segments": 16, "color": [0.55, 0.52, 0.46], "look": "stone"},
-    {"name": "Pillar 2", "shape": "cylinder", "size": [1.2, 3.5, 1.2], "position": [8, 1.75, -8], "segments": 16, "color": [0.55, 0.52, 0.46], "look": "stone"},
-    {"name": "Pillar 3", "shape": "cylinder", "size": [1.2, 3.5, 1.2], "position": [-8, 1.75, 8], "segments": 16, "color": [0.55, 0.52, 0.46], "look": "stone"},
-    {"name": "Pillar 4", "shape": "cylinder", "size": [1.2, 3.5, 1.2], "position": [8, 1.75, 8], "segments": 16, "color": [0.55, 0.52, 0.46], "look": "stone"},
-    {"name": "Crate", "shape": "box", "size": [1.2, 1.2, 1.2], "position": [11, 0.6, 2], "rotation": [0, 20, 0], "bevel": 0.04, "color": [0.55, 0.38, 0.2], "look": "wood"},
-    {"name": "Crate 2", "shape": "box", "size": [1, 1, 1], "position": [-11, 0.5, -1], "rotation": [0, -15, 0], "bevel": 0.04, "color": [0.55, 0.38, 0.2], "look": "wood"}
+    {"name": "Floor", "shape": "box", "size": [32, 0.5, 32], "position": [0, -0.25, 0], "color": [0.42, 0.4, 0.36], "look": "stone", "wear": 0.4, "roughness": 0.9},
+    {"name": "Wall North", "shape": "box", "size": [32, 1.4, 1], "position": [0, 0.7, -15.5], "bevel": 0.05, "color": [0.5, 0.46, 0.4], "look": "stone", "wear": 0.4},
+    {"name": "Wall South", "shape": "box", "size": [32, 1.4, 1], "position": [0, 0.7, 15.5], "bevel": 0.05, "color": [0.5, 0.46, 0.4], "look": "stone", "wear": 0.4},
+    {"name": "Wall West", "shape": "box", "size": [1, 1.4, 30], "position": [-15.5, 0.7, 0], "bevel": 0.05, "color": [0.5, 0.46, 0.4], "look": "stone", "wear": 0.4},
+    {"name": "Wall East", "shape": "box", "size": [1, 1.4, 30], "position": [15.5, 0.7, 0], "bevel": 0.05, "color": [0.5, 0.46, 0.4], "look": "stone", "wear": 0.4},
+    {"name": "Pillar", "shape": "cylinder", "size": [1.2, 3.5, 1.2], "position": [-8, 1.75, -8], "segments": 16, "color": [0.55, 0.52, 0.46], "look": "stone", "wear": 0.4},
+    {"name": "Pillar 2", "shape": "cylinder", "size": [1.2, 3.5, 1.2], "position": [8, 1.75, -8], "segments": 16, "color": [0.55, 0.52, 0.46], "look": "stone", "wear": 0.4},
+    {"name": "Pillar 3", "shape": "cylinder", "size": [1.2, 3.5, 1.2], "position": [-8, 1.75, 8], "segments": 16, "color": [0.55, 0.52, 0.46], "look": "stone", "wear": 0.4},
+    {"name": "Pillar 4", "shape": "cylinder", "size": [1.2, 3.5, 1.2], "position": [8, 1.75, 8], "segments": 16, "color": [0.55, 0.52, 0.46], "look": "stone", "wear": 0.4},
+    {"name": "Crate", "shape": "box", "size": [1.2, 1.2, 1.2], "position": [11, 0.6, 2], "rotation": [0, 20, 0], "bevel": 0.04, "color": [0.55, 0.38, 0.2], "look": "wood", "wear": 0.4},
+    {"name": "Crate 2", "shape": "box", "size": [1, 1, 1], "position": [-11, 0.5, -1], "rotation": [0, -15, 0], "bevel": 0.04, "color": [0.55, 0.38, 0.2], "look": "wood", "wear": 0.4}
   ]
 }
