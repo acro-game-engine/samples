@@ -1,5 +1,7 @@
 .build/
 .build-wasm/
+.build-ios-sim/
+.build-ios-device/
 .swiftpm/
 *.xcodeproj
 DerivedData/
