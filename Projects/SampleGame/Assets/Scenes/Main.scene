@@ -10,6 +10,19 @@
           "near" : 0.1,
           "reversedZ" : false
         },
+        "CameraRig" : {
+          "autoRecenter" : false,
+          "distance" : 7,
+          "maxPitch" : 75,
+          "minPitch" : 5,
+          "mode" : "thirdPerson",
+          "pitch" : 18,
+          "target" : {
+            "$ref" : "070792d804af5774850f63df0a414442"
+          },
+          "targetOffset" : [0, 1.5, 0],
+          "yaw" : 0
+        },
         "Name" : {
           "value" : "Main Camera"
         },
