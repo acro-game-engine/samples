@@ -10,3 +10,4 @@ DerivedData/
 Package.resolved
 # Build output (exports, release folders)
 /Build/
+.build-android/
