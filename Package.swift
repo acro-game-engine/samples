@@ -54,6 +54,16 @@ let iosTargets: [Target] = environment["ACRO_IOS_PLAYER"] != nil
                          swiftSettings: [.enableExperimentalFeature("Extern")])]
     : []
 
+// The Android player with SampleGame linked in statically (Spikes/AndroidPlayer, the engine's
+// Scripts/android-emulator-smoke.sh and docs/Android.md): a shared library NativeActivity loads,
+// built only with ENGINE_ANDROID=1 (which the engine's manifest needs for Android builds too).
+let androidBuild = environment["ENGINE_ANDROID"].map { $0 != "0" && !$0.isEmpty } ?? false
+let androidProducts: [Product] = androidBuild ? [.library(name: "AndroidPlayer", type: .dynamic, targets: ["AndroidPlayer"])] : []
+let androidTargets: [Target] = androidBuild
+    ? [.target(name: "AndroidPlayer", dependencies: [engine, "SampleGame"], path: "Spikes/AndroidPlayer",
+               swiftSettings: [.enableExperimentalFeature("Extern")])]
+    : []
+
 // The file the editor and GameRunner generate in a game target's folder (the engine's ScriptRegistry).
 let templateScriptRegistry = "ScriptRegistry.generated.swift"
 
@@ -62,9 +72,9 @@ let package = Package(
     platforms: [.macOS(.v14), .iOS(.v17)],
     products: [
         .executable(name: "Demo", targets: ["Demo"]),
-    ],
+    ] + androidProducts,
     dependencies: [enginePackage] + webPackages,
-    targets: wasmTargets + iosTargets + [
+    targets: wasmTargets + iosTargets + androidTargets + [
         // The engine's feature scenes: `swift run Demo [--scene <name>]`, `Demo --list`.
         .executableTarget(
             name: "Demo",
