@@ -47,17 +47,24 @@ let wasmTargets: [Target] = wasmBuild
                          swiftSettings: [.enableExperimentalFeature("Extern")] + wasmFoundationSettings)]
     : []
 
+// The iOS player with SampleGame linked in statically (Spikes/IOSPlayer, the engine's
+// Scripts/ios-sim-smoke.sh and docs/iOS.md), built only with ACRO_IOS_PLAYER=1.
+let iosTargets: [Target] = environment["ACRO_IOS_PLAYER"] != nil
+    ? [.executableTarget(name: "IOSPlayer", dependencies: [engine, "SampleGame"], path: "Spikes/IOSPlayer",
+                         swiftSettings: [.enableExperimentalFeature("Extern")])]
+    : []
+
 // The file the editor and GameRunner generate in a game target's folder (the engine's ScriptRegistry).
 let templateScriptRegistry = "ScriptRegistry.generated.swift"
 
 let package = Package(
     name: "AcroSamples",
-    platforms: [.macOS(.v14)],
+    platforms: [.macOS(.v14), .iOS(.v17)],
     products: [
         .executable(name: "Demo", targets: ["Demo"]),
     ],
     dependencies: [enginePackage] + webPackages,
-    targets: wasmTargets + [
+    targets: wasmTargets + iosTargets + [
         // The engine's feature scenes: `swift run Demo [--scene <name>]`, `Demo --list`.
         .executableTarget(
             name: "Demo",
