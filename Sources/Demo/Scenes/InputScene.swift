@@ -185,6 +185,7 @@ final class InputScene: DemoScene {
         switch binding {
         case .stick(let stick): stick == .left ? "Left Stick" : "Right Stick"
         case .composite(let u, let d, let l, let r): [u, l, d, r].map(\.displayName).joined(separator: " ")
+        case .virtualStick(let name): "On-screen Stick \(name)"
         }
     }
 
