@@ -1,5 +1,7 @@
 .build/
 .build-wasm/
+.build-ios-sim/
+.build-ios-device/
 .swiftpm/
 *.xcodeproj
 DerivedData/
@@ -8,3 +10,4 @@ DerivedData/
 Package.resolved
 # Build output (exports, release folders)
 /Build/
+.build-android/
