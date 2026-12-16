@@ -6,6 +6,11 @@
 //   Editor --cook Projects/SampleGame --platform macos --gpu astc --out /tmp/pack
 //   PACKAGE=. PRODUCT=AndroidPlayer APP_ID=dev.acro.samplegame PACK=/tmp/pack/SampleGame.pack \
 //       ../engine/Scripts/android-emulator-smoke.sh
+//
+// The editor's Android export generates the same entry point for any project and packages, signs,
+// installs and runs it (the engine's docs/Android.md "Exporting"):
+//
+//   Editor --build-game Projects/SampleGame --platform android --run --seconds 60 --screenshot /tmp/sg.png
 import Engine
 #if os(Android)
 @_extern(c, "acro_module_v1") func gameModuleEntry(_ module: UnsafeMutableRawPointer) -> Int32
