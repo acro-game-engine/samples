@@ -8,7 +8,7 @@ Examples for the [Acro](https://github.com/acro-game-engine/engine) game engine:
 | `Sources/SampleGame/`, `Projects/SampleGame/` | **SampleGame**: a small game as a game module, and its editor project (scenes, assets, playtests) |
 | `Sources/Orbfall/` | **Orbfall**: a peg-clearing arcade game as a game module |
 | `Projects/ActionTemplate/`, `Projects/PlatformerTemplate/` | **Project templates**: a third-person action game and a 2D platformer, each a complete project with its own game code package and playtests (the editor's New Project templates) |
-| `Spikes/WasmPlayer/` | The browser player with SampleGame linked in (WebAssembly builds only) |
+| `Players/` | SampleGame's players with it linked in statically: `WebPlayer` (WebAssembly builds only), `IOSPlayer` (`ACRO_IOS_PLAYER=1`) and `AndroidPlayer` (`ENGINE_ANDROID=1`) |
 | `Scripts/` | Scene renders, the quick-save check, the web player and its size check |
 
 Its sibling repositories are [engine](https://github.com/acro-game-engine/engine) (the `Engine` library and `GameRunner`) and [editor](https://github.com/acro-game-engine/editor).
@@ -81,7 +81,7 @@ swift run -c release GameRunner PlatformerTemplate --package Projects/Platformer
 
 - `Scripts/render-scenes.sh [quality] [output-dir]` renders every Demo scene on each available backend and checks that they match (`GOLDEN_DIR` compares with reference images using the engine's `Scripts/compare-golden.sh`).
 - `Scripts/check-quicksave.sh [backend]` drives the `character` scene's quick save and load and checks that everything is put back.
-- `Scripts/web-player.sh <game.pack>` builds `WasmPlayer` with the Swift WebAssembly SDK (`ENGINE_WASM=1`) and serves it with the engine's web page (`Web/`); `--demo` serves the Demo's scenes instead. See the engine's `docs/wasm-spike.md`.
+- `Scripts/web-player.sh <game.pack>` builds `WebPlayer` with the Swift WebAssembly SDK (`ENGINE_WASM=1`) and serves it with the engine's web page (`Web/`); `--demo` serves the Demo's scenes instead. See the engine's `docs/WebInternals.md`.
 - `Scripts/wasm-size.sh` builds the release browser player and checks its size budgets.
 
 ## License
