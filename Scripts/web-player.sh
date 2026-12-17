@@ -1,23 +1,23 @@
 #!/usr/bin/env bash
-# Builds the browser player (Spikes/WasmPlayer: SampleGame linked in) and serves it with a pack.
+# Builds the browser player (Players/WebPlayer: SampleGame linked in) and serves it with a pack.
 #
 #   Scripts/web-player.sh <game.pack> [--release] [--port <n>] [--out <dir>] [--no-build] [--no-serve]
 #   Scripts/web-player.sh --demo [same options]     the Demo app's scenes instead (no pack)
 #   Scripts/web-player.sh --export <project> [--release] [--port <n>] [--out <dir>] [--no-serve]
 #
-# Builds with the Swift Wasm SDK (ENGINE_WASM=1, see the engine's docs/wasm-spike.md), packages the wasm with
+# Builds with the Swift Wasm SDK (ENGINE_WASM=1, see the engine's docs/WebInternals.md), packages the wasm with
 # JavaScriptKit's PackageToJS plugin, and assembles a static site in <dir> (default
 # .build-wasm/web-player):
 #
 #   index.html, loader.js, saves.js, webgl2.js, liveops.js   from the engine's Web/
-#   app/                    PackageToJS output (WasmPlayer.wasm, instantiate.js, runtime.js, ...)
+#   app/                    PackageToJS output (WebPlayer.wasm, instantiate.js, runtime.js, ...)
 #   vendor/browser_wasi_shim/   the WASI shim (npm package, cached in .build-wasm/web-deps)
 #   engine/                 the engine resources (Acro_EngineCore.bundle) and engine/manifest.json
 #   game.pack, player.json  the pack, and what the loader fetches
 #
 # --export <project> instead exports the project the way the editor's Web export does
 # (`Editor --build-game <project> --platform web`, GameExporterWeb.swift): the project's own game
-# code and scenes in a generated player package rather than the spike's WasmPlayer (SampleGame
+# code and scenes in a generated player package rather than the samples' WebPlayer (SampleGame
 # linked in) with a pack you cooked, wasm-opt in release, only the WGSL and GLSL ES shaders and fonts of the
 # engine resources, a README.txt, and a pack per texture family (game.bc.pack, game.astc.pack:
 # the page downloads the one the GPU samples) instead of game.pack. The folder is <dir>/<project name>/ (default
@@ -89,7 +89,7 @@ if [[ $demo == 1 ]]; then
 else
     [[ -n "$pack" ]] || usage
     [[ -f "$pack" ]] || { echo "No pack at $pack" >&2; exit 1; }
-    product=WasmPlayer out=${out:-.build-wasm/web-player}
+    product=WebPlayer out=${out:-.build-wasm/web-player}
 fi
 
 swift=${SWIFT:-$HOME/.swiftly/bin/swift}
@@ -146,9 +146,9 @@ else
     # packSize / wasmSize: totals for the page's progress bar; packHash (the pack header's): its key in the browser's cache.
     python3 -c 'import json, os, sys
 header = open(sys.argv[2], "rb").read(48)
-print(json.dumps({"wasm": "app/WasmPlayer.wasm", "pack": "game.pack", "packName": sys.argv[1], "engine": "engine/manifest.json",
+print(json.dumps({"wasm": "app/WebPlayer.wasm", "pack": "game.pack", "packName": sys.argv[1], "engine": "engine/manifest.json",
     "args": [], "packSize": os.path.getsize(sys.argv[2]), "packHash": header[32:48].decode("ascii"),
-    "wasmSize": os.path.getsize(sys.argv[3])}, indent=1))' "$(basename "$pack")" "$out/game.pack" "$out/app/WasmPlayer.wasm" > "$out/player.json"
+    "wasmSize": os.path.getsize(sys.argv[3])}, indent=1))' "$(basename "$pack")" "$out/game.pack" "$out/app/WebPlayer.wasm" > "$out/player.json"
 fi
 echo "Assembled $out ($(du -sh "$out" | cut -f1))"
 

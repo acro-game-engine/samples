@@ -1,4 +1,4 @@
-// Android spike (the engine's docs/Android.md): the entry point an exported game's Android library
+// The Android player (the engine's docs/Android.md): the entry point an exported game's Android library
 // has, with SampleGame linked in statically. Only part of the package with ENGINE_ANDROID=1, as a
 // shared library (libAndroidPlayer.so) that NativeActivity loads. `GamePlayer.androidMain`
 // registers the module and runs the game from `Engine.runApp` with the pack the APK carries.

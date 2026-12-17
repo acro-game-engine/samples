@@ -1,4 +1,4 @@
-// WebAssembly spike (docs/wasm-spike.md): the `main.swift` GameExporter generates for a player,
+// The web player (the engine's docs/WebInternals.md): the `main.swift` GameExporter generates for a player,
 // with SampleGame linked in statically. Only part of the package when ENGINE_WASM=1.
 //
 // Unlike the generated one, the entry point is declared with the C calling convention
@@ -17,7 +17,7 @@ import Foundation
 #endif
 import JavaScriptKit
 
-// Spike-only check of the browser frame driver while there's no WebGPU device or canvas
+// Debugging option: a check of the browser frame driver for when there's no WebGPU device or canvas
 // window to start the engine with: `acro.probeFrames = n` (`?probe=n` on the page) runs a
 // stand-in `tick` from requestAnimationFrame n times, logging each frame's timestamp.
 if !WebFrameDriver.isRunning, let count = WebHost.acro.probeFrames.number, count > 0 {

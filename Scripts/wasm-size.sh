@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Builds the release browser player (Spikes/WasmPlayer: SampleGame linked in), strips it and
-# prints its sizes; fails when one is over budget (see the engine's docs/wasm-spike.md, "Size").
+# Builds the release browser player (Players/WebPlayer: SampleGame linked in), strips it and
+# prints its sizes; fails when one is over budget (see the engine's docs/WebInternals.md, "Size").
 #
 #   Scripts/wasm-size.sh [--no-build] [--wasm-opt]
 #
@@ -41,15 +41,15 @@ done
 command -v brotli >/dev/null || { echo "brotli is needed (brew install brotli)" >&2; exit 1; }
 
 if (( build )); then
-    ENGINE_WASM=1 "$swift" build -c release --swift-sdk "$sdk" --scratch-path .build-wasm --product WasmPlayer
+    ENGINE_WASM=1 "$swift" build -c release --swift-sdk "$sdk" --scratch-path .build-wasm --product WebPlayer
 fi
-wasm=.build-wasm/out/Products/Release-webassembly-wasm32/WasmPlayer.wasm
-[[ -f $wasm ]] || wasm=.build-wasm/release/WasmPlayer.wasm
-[[ -f $wasm ]] || { echo "No release WasmPlayer.wasm (build first)" >&2; exit 1; }
+wasm=.build-wasm/out/Products/Release-webassembly-wasm32/WebPlayer.wasm
+[[ -f $wasm ]] || wasm=.build-wasm/release/WebPlayer.wasm
+[[ -f $wasm ]] || { echo "No release WebPlayer.wasm (build first)" >&2; exit 1; }
 
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
-stripped=$tmp/WasmPlayer.wasm
+stripped=$tmp/WebPlayer.wasm
 "$llvm/llvm-objcopy" --strip-all "$wasm" "$stripped"
 
 size() { wc -c < "$1" | tr -d ' '; }
@@ -66,7 +66,7 @@ report() {  # label file
     data=$((16#$(section "$file" DATA)))
     printf '%-22s stripped %9s   gzip %9s   brotli %9s   code %9s   data %9s\n' \
         "$1" "$(mb "$bytes")" "$(mb "$gz")" "$(mb "$br")" "$(mb "$code")" "$(mb "$data")"
-    if [[ $1 == WasmPlayer.wasm ]]; then
+    if [[ $1 == WebPlayer.wasm ]]; then
         over() { if (( $2 > $3 )); then echo "Over budget: $1 is $(mb "$2"), the budget is $(mb "$3")" >&2; status=1; fi; }
         over stripped "$bytes" "$budget_stripped"
         over gzip "$gz" "$budget_gzip"
@@ -75,7 +75,7 @@ report() {  # label file
     fi
 }
 
-report WasmPlayer.wasm "$stripped"
+report WebPlayer.wasm "$stripped"
 if grep -q icudt "$stripped"; then
     echo "ICU's data is linked in: something imports Foundation on WASI (use WASIFoundation, see Package.swift here and in the engine)" >&2
     status=1
