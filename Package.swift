@@ -32,7 +32,7 @@ let wasmFoundationSettings: [SwiftSetting] = wasmBuild
         .flatMap { ["-Xfrontend", "-disable-autolink-library", "-Xfrontend", $0] } + ["-Xcc", "-msimd128"])]
     : []
 
-// WebAssembly: JavaScriptKit (also the engine's dependency) for WasmPlayer, and its PackageToJS
+// WebAssembly: JavaScriptKit (also the engine's dependency) for WebPlayer, and its PackageToJS
 // plugin (`swift package js`), which Scripts/web-player.sh packages the player with.
 let webPackages: [Package.Dependency] = wasmBuild
     ? [.package(url: "https://github.com/swiftwasm/JavaScriptKit.git", from: "0.63.0")]
@@ -41,26 +41,26 @@ let webPackages: [Package.Dependency] = wasmBuild
 // The browser player with SampleGame linked in statically (Scripts/web-player.sh,
 // Scripts/wasm-size.sh), built only with ENGINE_WASM=1.
 let wasmTargets: [Target] = wasmBuild
-    ? [.executableTarget(name: "WasmPlayer",
+    ? [.executableTarget(name: "WebPlayer",
                          dependencies: [engine, "SampleGame", .product(name: "JavaScriptKit", package: "JavaScriptKit")] + wasiFoundationDependency,
-                         path: "Spikes/WasmPlayer",
+                         path: "Players/WebPlayer",
                          swiftSettings: [.enableExperimentalFeature("Extern")] + wasmFoundationSettings)]
     : []
 
-// The iOS player with SampleGame linked in statically (Spikes/IOSPlayer, the engine's
+// The iOS player with SampleGame linked in statically (Players/IOSPlayer, the engine's
 // Scripts/ios-sim-smoke.sh and docs/iOS.md), built only with ACRO_IOS_PLAYER=1.
 let iosTargets: [Target] = environment["ACRO_IOS_PLAYER"] != nil
-    ? [.executableTarget(name: "IOSPlayer", dependencies: [engine, "SampleGame"], path: "Spikes/IOSPlayer",
+    ? [.executableTarget(name: "IOSPlayer", dependencies: [engine, "SampleGame"], path: "Players/IOSPlayer",
                          swiftSettings: [.enableExperimentalFeature("Extern")])]
     : []
 
-// The Android player with SampleGame linked in statically (Spikes/AndroidPlayer, the engine's
+// The Android player with SampleGame linked in statically (Players/AndroidPlayer, the engine's
 // Scripts/android-emulator-smoke.sh and docs/Android.md): a shared library NativeActivity loads,
 // built only with ENGINE_ANDROID=1 (which the engine's manifest needs for Android builds too).
 let androidBuild = environment["ENGINE_ANDROID"].map { $0 != "0" && !$0.isEmpty } ?? false
 let androidProducts: [Product] = androidBuild ? [.library(name: "AndroidPlayer", type: .dynamic, targets: ["AndroidPlayer"])] : []
 let androidTargets: [Target] = androidBuild
-    ? [.target(name: "AndroidPlayer", dependencies: [engine, "SampleGame"], path: "Spikes/AndroidPlayer",
+    ? [.target(name: "AndroidPlayer", dependencies: [engine, "SampleGame"], path: "Players/AndroidPlayer",
                swiftSettings: [.enableExperimentalFeature("Extern")])]
     : []
 

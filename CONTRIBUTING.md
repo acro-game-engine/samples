@@ -1,6 +1,6 @@
 # Contributing to the Acro samples
 
-This repo holds the Demo, SampleGame (with its project in `Projects/SampleGame`), Orbfall and the WasmPlayer spike. Changes to the engine itself go to [acro-game-engine/engine](https://github.com/acro-game-engine/engine), and editor changes go to [acro-game-engine/editor](https://github.com/acro-game-engine/editor). Each has its own CONTRIBUTING.
+This repo holds the Demo, SampleGame (with its project in `Projects/SampleGame`), Orbfall and the web, iOS and Android players (`Players/`). Changes to the engine itself go to [acro-game-engine/engine](https://github.com/acro-game-engine/engine), and editor changes go to [acro-game-engine/editor](https://github.com/acro-game-engine/editor). Each has its own CONTRIBUTING.
 
 ## Set up
 
